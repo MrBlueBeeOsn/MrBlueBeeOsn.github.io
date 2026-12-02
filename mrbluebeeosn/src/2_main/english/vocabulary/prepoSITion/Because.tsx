@@ -52,11 +52,11 @@ export default function Because(): React.JSX.Element {
       
         <ul className="list-square">
       
-          <li id="prepoSITion">we STAYED inDOORS be<strong>cause</strong> it was RAINing HEAVily.</li>
-          <li className="margin-bottom-20 list-none">We did not go outside because it was raining a lot.</li>
+          <li id="prepoSITion">we <span className="pill-teal">STAYED</span> inDOORS be<strong>cause</strong> it <span className="pill-teal">was RAINing</span> HEAVily.</li>
+          <li className="margin-bottom-20 list-none">We <span className="pill-teal">did</span> not <span className="pill-teal">go</span> outside because it <span className="pill-teal">was raining</span> a lot.</li>
 
-          <li>i PASSED the eXAM be<strong>cause</strong> i STUDied HARD <strong>ever</strong>y NIGHT.</li>
-          <li className="list-none">I passed the exam because I studied hard every night.</li>
+          <li>i <span className="pill-teal">PASSED</span> the eXAM be<strong>cause</strong> i <span className="pill-teal">STUDied</span> HARD <strong>ever</strong>y NIGHT.</li>
+          <li className="list-none">I <span className="pill-teal">passed</span> the exam because I <span className="pill-teal">studied</span> hard every night.</li>
       
         </ul>
 
@@ -95,26 +95,26 @@ export default function Because(): React.JSX.Element {
 
         <ul className="list-square">
         
-          <li id="prepoSITion">the FLIGHT was deLAYED be<strong>cause</strong> of the THICK FOG.</li>
-          <li className="margin-bottom-20 list-none">The plane could not take off because there was too much fog.</li>
+          <li id="prepoSITion">the FLIGHT <span className="pill-teal">was deLAYED</span> be<strong>cause</strong> of the THICK FOG.</li>
+          <li className="margin-bottom-20 list-none">The plane <span className="pill-teal">could</span> not <span className="pill-teal">take off</span> because there <span className="pill-teal">was</span> too much fog.</li>
         
-          <li id="ADjective">there is a CLEAR CAUsal LINK between POVerty and LACK of eduCAtion.</li>
-          <li className="margin-bottom-20 list-none">There is a clear link between being poor and not having a good education.</li>
+          <li id="ADjective">there <span className="pill-teal">is</span> a CLEAR CAUsal LINK between POVerty and LACK of eduCAtion.</li>
+          <li className="margin-bottom-20 list-none">There <span className="pill-teal">is</span> a clear link between <span className="pill-teal">being</span> poor and not <span className="pill-teal">having</span> a good education.</li>
 
-          <li id="NOUN">the poLICE are TRYing to FIND the CAUSE of the ACcident.</li>
-          <li className="margin-bottom-20 list-none">The police are trying to figure out what caused the accident.</li>
+          <li id="NOUN">the poLICE <span className="pill-teal">are TRYing</span> to <span className="pill-teal">FIND</span> the CAUSE of the ACcident.</li>
+          <li className="margin-bottom-20 list-none">The police <span className="pill-teal">are trying</span> to <span className="pill-teal">figure out</span> what <span className="pill-teal">caused</span> the accident.</li>
           
-          <li>the STUDy inVEStigates the LAW of cauSALity in HUman beHAvior.</li>
-          <li className="margin-bottom-20 list-none">The study looks at how people's thoughts and actions are related to each other.</li>
+          <li>the STUDy <span className="pill-teal">inVEStigates</span> the LAW of cauSALity in HUman beHAvior.</li>
+          <li className="margin-bottom-20 list-none">The study <span className="pill-teal">looks at</span> how people's thoughts and actions <span className="pill-teal">are</span> related to each other.</li>
 
-          <li>the reSEARCH PROVED a STRONG cauSAtion between SMOking and LUNG diSEASE.</li>
-          <li className="margin-bottom-20 list-none">Research showed a clear link between smoking and lung disease.</li>
+          <li>the reSEARCH <span className="pill-teal">PROVED</span> a STRONG cauSAtion between <span className="pill-teal">SMOking</span> and LUNG diSEASE.</li>
+          <li className="margin-bottom-20 list-none">Research <span className="pill-teal">showed</span> a clear link between <span className="pill-teal">smoking</span> and lung disease.</li>
 
-          <li id="VERB">the HEAVy RAIN could CAUSE seVERE FLOODing in LOW-LYing AReas.</li>
-          <li className="margin-bottom-20 list-none">Heavy rain could cause major flooding in low-lying areas.</li>
+          <li id="VERB">the HEAVy RAIN <span className="pill-teal">could CAUSE</span> seVERE FLOODing in LOW-LYing AReas.</li>
+          <li className="margin-bottom-20 list-none">Heavy rain <span className="pill-teal">could cause</span> major flooding in low-lying areas.</li>
 
-          <li id="ADverb">the TWO hisTORical eVENTS are CAUsally reLAted to EACH OTHer.</li>
-          <li className="margin-bottom-20 list-none">There is usually a connection between the two historical events.</li>
+          <li id="ADverb">the TWO hisTORical eVENTS <span className="pill-teal">are</span> CAUsally reLAted to EACH OTHer.</li>
+          <li className="margin-bottom-20 list-none">There <span className="pill-teal">is</span> usually a connection between the two historical events.</li>
           
 
         </ul>
@@ -135,8 +135,8 @@ export default function Because(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>since you are alREADy HERE, you can HELP us with DINner.</li>
-          <li className="list-none">Since you're already here, you can cook dinner.</li>
+          <li>since you <span className="pill-teal">are</span> alREADy HERE, you <span className="pill-teal">can HELP</span> us with DINner.</li>
+          <li className="list-none">Since you<span className="pill-teal">'re</span> already here, you <span className="pill-teal">can cook</span> dinner.</li>
 
         </ul>
 
@@ -148,8 +148,8 @@ export default function Because(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>as the WEAther was BAD, the OUTdoor FLIGHT was CANceled.</li>
-          <li className="list-none">Since the weather was bad, the flight outside was canceled.</li>
+          <li>as the WEAther <span className="pill-teal">was</span> BAD, the OUTdoor FLIGHT <span className="pill-teal">was CANceled.</span></li>
+          <li className="list-none">Since the weather <span className="pill-teal">was</span> bad, the flight outside <span className="pill-teal">was canceled.</span></li>
 
         </ul>
 
@@ -161,8 +161,8 @@ export default function Because(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>GIVen that she has no PRIor exPErience, she DID a WONderful JOB.</li>
-          <li className="list-none">She did a great job, especially since she didn't have any previous experience.</li>
+          <li><span className="pill-teal">GIVen</span> that she <span className="pill-teal">has</span> no PRIor exPErience, she <span className="pill-teal">DID</span> a WONderful JOB.</li>
+          <li className="list-none">She <span className="pill-teal">did</span> a great job, especially since she <span className="pill-teal">didn't have</span> any previous experience.</li>
 
         </ul>
 
@@ -174,8 +174,8 @@ export default function Because(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>NOW that the eXAMS are OVer, we can FInally reLAX.</li>
-          <li className="list-none">Now that the exams are done, we can finally relax.</li>
+          <li>NOW that the eXAMS <span className="pill-teal">are</span> OVer, we <span className="pill-teal">can</span> FInally <span className="pill-teal">reLAX.</span></li>
+          <li className="list-none">Now that the exams <span className="pill-teal">are done,</span> we <span className="pill-teal">can</span> finally <span className="pill-teal">relax.</span></li>
 
         </ul>
 
@@ -187,8 +187,8 @@ export default function Because(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>SEEing that it is getting LATE, we should PROBably HEAD HOME.</li>
-          <li className="list-none">It's getting late, so we should probably head home.</li>
+          <li><span className="pill-teal">SEEing</span> that it <span className="pill-teal">is GETting</span> LATE, we <span className="pill-teal">should</span> PROBably <span className="pill-teal">HEAD</span> HOME.</li>
+          <li className="list-none">It<span className="pill-teal">'s getting</span> late, so we <span className="pill-teal">should</span> probably <span className="pill-teal">head</span> home.</li>
 
         </ul>
 
@@ -200,8 +200,8 @@ export default function Because(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>we must START EARly, for the JOURney is LONG.</li>
-          <li className="list-none">We have to begin early because the journey takes a long time.</li>
+          <li>we <span className="pill-teal">must START</span> EARly, for the JOURney <span className="pill-teal">is</span> LONG.</li>
+          <li className="list-none">We <span className="pill-teal">have</span> to <span className="pill-teal">begin</span> early because the journey <span className="pill-teal">takes</span> a long time.</li>
 
         </ul>
 
@@ -213,8 +213,8 @@ export default function Because(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>this comPUter is uNIQUE in that it can THINK like a HUman.</li>
-          <li className="list-none">This computer is different from all the others because it can think like a person.</li>
+          <li>this comPUter <span className="pill-teal">is</span> uNIQUE in that it <span className="pill-teal">can THINK</span> like a HUman.</li>
+          <li className="list-none">This computer <span className="pill-teal">is</span> different from all the others because it <span className="pill-teal">can think</span> like a person.</li>
 
         </ul>
 
@@ -226,8 +226,8 @@ export default function Because(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>he was acQUITTED on the GROUNDS that there was insufFICient EVidence.</li>
-          <li className="list-none">He was found not guilty because there wasn't enough evidence.</li>
+          <li>he <span className="pill-teal">was acQUITted</span> on the GROUNDS that there <span className="pill-teal">was</span> insufFICient EVidence.</li>
+          <li className="list-none">He <span className="pill-teal">was found</span> not guilty because there <span className="pill-teal">wasn't</span> enough evidence.</li>
 
         </ul>
 

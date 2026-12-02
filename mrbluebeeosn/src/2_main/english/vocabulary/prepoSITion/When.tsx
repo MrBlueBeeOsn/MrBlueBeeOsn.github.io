@@ -40,14 +40,14 @@ export default function When(): React.JSX.Element {
 
         <ul className="list-square">
       
-          <li id="prepoSITion">i will CALL you when i arRIVE at the STAtion.</li>
-          <li className="margin-bottom-20 list-none">I'll call you as soon as I get to the station.</li>
+          <li id="prepoSITion">i <span className="pill-teal">will CALL</span> you when i <span className="pill-teal">arRIVE</span> at the STAtion.</li>
+          <li className="margin-bottom-20 list-none">I<span className="pill-teal">'ll call</span> you as soon as I <span className="pill-teal">get</span> to the station.</li>
 
-          <li>he LIVED in LONdon when he was a CHILD.</li>
-          <li className="margin-bottom-20 list-none">He lived in London as a child.</li>
+          <li>he <span className="pill-teal">LIVED</span> in LONdon when he <span className="pill-teal">was</span> a CHILD.</li>
+          <li className="margin-bottom-20 list-none">He <span className="pill-teal">lived</span> in London as a child.</li>
 
-          <li>i will NEVer forGET the DAY when we FIRST MET.</li>
-          <li className="list-none">I'll always remember the day we first met.</li>
+          <li>i <span className="pill-teal">will</span> NEVer <span className="pill-teal">forGET</span> the DAY when we FIRST MET.</li>
+          <li className="list-none">I<span className="pill-teal">'ll</span> always <span className="pill-teal">remember</span> the day we first <span className="pill-teal">met.</span></li>
           <li className="list-none">It is used to replace a noun referring to time. This noun is connected to the relative clause.</li>
       
         </ul>
@@ -90,15 +90,15 @@ export default function When(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li id="ADverb">WHEN does the MOvie START?</li>
-          <li className="margin-bottom-20 list-none">When does the movie begin?</li>
+          <li id="ADverb">WHEN <span className="pill-teal">does</span> the MOvie <span className="pill-teal">START?</span></li>
+          <li className="margin-bottom-20 list-none">When <span className="pill-teal">does</span> the movie <span className="pill-teal">begin?</span></li>
 
-          <li>you DON'T HAVE to PAY me BACK RIGHT NOW. JUST DO it wheNEVer.</li>
-          <li className="list-none">You don't have to pay me back right now. Do it whenever you feel ready.</li>
+          <li>you <span className="pill-teal">DON'T HAVE</span> to <span className="pill-teal">PAY</span> me BACK RIGHT NOW. JUST <span className="pill-teal">DO</span> it wheNEVer.</li>
+          <li className="list-none">You <span className="pill-teal">don't have</span> to <span className="pill-teal">pay</span> me back right now. <span className="pill-teal">Do</span> it whenever you <span className="pill-teal">feel</span> ready.</li>
           <li className="margin-bottom-20 list-none">Use it by itself.</li>
 
-          <li>wheNEVer WILL they FINish this conSTRUCTion WORK?</li>
-          <li className="list-none">Will they ever finish the construction work?</li>
+          <li>wheNEVer <span className="pill-teal">WILL</span> they <span className="pill-teal">FINish</span> this conSTRUCTion WORK?</li>
+          <li className="list-none"><span className="pill-teal">Will</span> they ever <span className="pill-teal">finish</span> the construction work?</li>
           <li className="list-none">It is used in questions.</li>
 
         </ul>
@@ -119,8 +119,8 @@ export default function When(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>as she GREW OLDer, she GAINED MORE CONfidence.</li>
-          <li className="list-none">As she got older, she became more confident.</li>
+          <li>as she <span className="pill-teal">GREW</span> OLDer, she <span className="pill-teal">GAINED</span> MORE CONfidence.</li>
+          <li className="list-none">As she <span className="pill-teal">got</span> older, she <span className="pill-teal">became</span> more confident.</li>
 
         </ul>
 
@@ -132,8 +132,8 @@ export default function When(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>the PHONE RANG while i was TAking a SHOWer.</li>
-          <li className="list-none">I was taking a shower when the phone rang.</li>
+          <li>the PHONE <span className="pill-teal">RANG</span> while i <span className="pill-teal">was TAking</span> a SHOWer.</li>
+          <li className="list-none">I <span className="pill-teal">was taking</span> a shower when the phone <span className="pill-teal">rang.</span></li>
 
         </ul>
 
@@ -145,8 +145,8 @@ export default function When(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>once you FINish your HOMEwork, you can PLAY VIDeo GAMES.</li>
-          <li className="list-none">After you complete your homework, you can watch video games.</li>
+          <li>once you <span className="pill-teal">FINish</span> your HOMEwork, you <span className="pill-teal">can PLAY</span> VIDeo GAMES.</li>
+          <li className="list-none">After you <span className="pill-teal">complete</span> your homework, you <span className="pill-teal">can watch</span> video games.</li>
 
         </ul>
 
@@ -158,8 +158,8 @@ export default function When(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>at the TIME that the eCONomy CRASHED, <strong>man</strong>y PEOple LOST their JOBS.</li>
-          <li className="list-none">A lot of people lost their jobs when the economy crashed.</li>
+          <li>at the TIME that the eCONomy <span className="pill-teal">CRASHED,</span> <strong>man</strong>y PEOple <span className="pill-teal">LOST</span> their JOBS.</li>
+          <li className="list-none">A lot of people <span className="pill-teal">lost</span> their jobs when the economy <span className="pill-teal">crashed.</span></li>
 
         </ul>
 
@@ -171,8 +171,8 @@ export default function When(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>u<strong>pon</strong> arRIving at the hoTEL, they WENT STRAIGHT to regisTRAtion.</li>
-          <li className="list-none">When they arrived at the hotel, they immediately went to the registration desk.</li>
+          <li>u<strong>pon</strong> <span className="pill-teal">arRIving</span> at the hoTEL, they <span className="pill-teal">WENT</span> STRAIGHT to regisTRAtion.</li>
+          <li className="list-none">When they <span className="pill-teal">arrived</span> at the hotel, they immediately <span className="pill-teal">went</span> to the registration desk.</li>
 
         </ul>
 
@@ -184,8 +184,8 @@ export default function When(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>by the TIME we REACHED the CINema, the MOvie had alREADy STARTed.</li>
-          <li className="list-none">By the time we got to the cinema, the movie had already begun.</li>
+          <li>by the TIME we <span className="pill-teal">REACHED</span> the CINema, the MOvie <span className="pill-teal">had</span> alREADy <span className="pill-teal">STARTed.</span></li>
+          <li className="list-none">By the time we <span className="pill-teal">got</span> to the cinema, the movie <span className="pill-teal">had</span> already <span className="pill-teal">begun.</span></li>
 
         </ul>
 
@@ -198,8 +198,8 @@ export default function When(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>you can BORrow my CAR whe<strong>nev</strong>er you NEED it.</li>
-          <li className="margin-bottom-20 list-none">You are welcome to borrow my car whenever you need it.</li>
+          <li>you can <span className="pill-teal">BORrow</span> my CAR whe<strong>nev</strong>er you <span className="pill-teal">NEED</span> it.</li>
+          <li className="margin-bottom-20 list-none">You <span className="pill-teal">are</span> welcome to <span className="pill-teal">borrow</span> my car whenever you <span className="pill-teal">need</span> it.</li>
 
         </ul>
       
@@ -212,8 +212,8 @@ export default function When(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>they reTURNED whence they CAME.</li>
-          <li className="list-none">They went back to the place they came from.</li>
+          <li>they <span className="pill-teal">reTURNED</span> whence they <span className="pill-teal">CAME.</span></li>
+          <li className="list-none">They <span className="pill-teal">went</span> back to the place they <span className="pill-teal">came</span> from.</li>
 
         </ul>
 
