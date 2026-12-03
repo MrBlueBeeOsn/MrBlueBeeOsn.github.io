@@ -40,11 +40,11 @@ export default function Although(): React.JSX.Element {
 
         <ul className="list-square">
       
-          <li id="prepoSITion">al<strong>though</strong> it RAINED HEAVily, they STILL WENT for a WALK.</li>
-          <li className="margin-bottom-20 list-none">They went out for a walk even though it was raining very heavily.</li>
+          <li id="prepoSITion">al<strong>though</strong> it <span className="pill-teal">RAINED</span> HEAVily, they STILL <span className="pill-teal">WENT</span> for a WALK.</li>
+          <li className="margin-bottom-20 list-none">They <span className="pill-teal">went out</span> for a walk even though it <span className="pill-teal">was raining</span> very heavily.</li>
 
-          <li>the ROOM was RATHer SMALL, al<strong>though</strong> it was VERy CLEAN and COMFORTable.</li>
-          <li className="list-none">The room was small, but it was very clean and comfortable.</li>
+          <li>the ROOM <span className="pill-teal">was</span> RATHer SMALL, al<strong>though</strong> it <span className="pill-teal">was</span> VERy CLEAN and COMFORTable.</li>
+          <li className="list-none">The room <span className="pill-teal">was</span> small, but it <span className="pill-teal">was</span> very clean and comfortable.</li>
       
         </ul>
 
@@ -83,8 +83,8 @@ export default function Although(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li id="ADverb">we comPLETely forGOT the MAP. we MANaged to FIND the hoTEL, THOUGH.</li>
-          <li className="margin-bottom-20 list-none">We didn't have a map, but we did find the hotel.</li>
+          <li id="ADverb">we comPLETely <span className="pill-teal">forGOT</span> the MAP. we <span className="pill-teal">MANaged</span> to <span className="pill-teal">FIND</span> the hoTEL, THOUGH.</li>
+          <li className="margin-bottom-20 list-none">We <span className="pill-teal">didn't have</span> a map, but we <span className="pill-teal">did find</span> the hotel.</li>
 
         </ul>
 
@@ -104,11 +104,11 @@ export default function Although(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>though she was TIred, she FINished the rePORT on TIME.</li>
-          <li className="margin-bottom-20 list-none">Even though she was tired, she completed the report on schedule.</li>
+          <li>though she <span className="pill-teal">was</span> TIred, she <span className="pill-teal">FINished</span> the rePORT on TIME.</li>
+          <li className="margin-bottom-20 list-none">Even though she <span className="pill-teal">was</span> tired, she <span className="pill-teal">completed</span> the report on schedule.</li>
 
-          <li>they deCIded to GO on a PICnic, though the WEATHer was disapPOINting.</li>
-          <li className="list-none">They decided to go on a picnic, even though the weather wasn't great.</li>
+          <li>they <span className="pill-teal">deCIded</span> to <span className="pill-teal">GO</span> on a PICnic, though the WEATHer <span className="pill-teal">was</span> disapPOINting.</li>
+          <li className="list-none">They <span className="pill-teal">decided</span> to <span className="pill-teal">go</span> on a picnic, even though the weather <span className="pill-teal">wasn't</span> great.</li>
 
         </ul>
 
@@ -120,8 +120,8 @@ export default function Although(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>Even though he STUDied HARD, he FAILED the FInal eXAM.</li>
-          <li className="list-none">He studied a lot, but he failed the final exam.</li>
+          <li>Even though he <span className="pill-teal">STUDied</span> HARD, he <span className="pill-teal">FAILED</span> the FInal eXAM.</li>
+          <li className="list-none">He <span className="pill-teal">studied</span> a lot, but he <span className="pill-teal">failed</span> the final exam.</li>
 
         </ul>
 
@@ -133,8 +133,8 @@ export default function Although(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>Even though there was a lot of traffic, we made it to the meeting on time.</li>
-          <li className="list-none">There was a lot of traffic, but we made it to the meeting on time.</li>
+          <li>Even though there <span className="pill-teal">was</span> a LOT of TRAFfic, we <span className="pill-teal">MADE</span> it to the MEETing on TIME.</li>
+          <li className="list-none">There <span className="pill-teal">was</span> a lot of traffic, but we <span className="pill-teal">made</span> it to the meeting on time.</li>
 
         </ul>
 
@@ -146,8 +146,8 @@ export default function Although(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>de<strong>spite</strong> HAVing a BAD COLD, she perFORMED BRILliantly on STAGE.</li>
-          <li className="list-none">She sang beautifully on stage, even though she had a bad cold.</li>
+          <li>de<strong>spite</strong> <span className="pill-teal">HAVing</span> a BAD COLD, she <span className="pill-teal">perFORMED</span> BRILliantly on STAGE.</li>
+          <li className="list-none">She <span className="pill-teal">sang</span> beautifully on stage, even though she <span className="pill-teal">had</span> a bad cold.</li>
 
         </ul>
 
@@ -159,8 +159,8 @@ export default function Although(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>Even if you START RIGHT NOW, you will STILL MISS the TRAIN.</li>
-          <li className="list-none">If you try to do this, it's likely you'll miss the train, even if you start right away.</li>
+          <li>Even if you <span className="pill-teal">START</span> RIGHT NOW, you <span className="pill-teal">will STILL</span> MISS the TRAIN.</li>
+          <li className="list-none">If you <span className="pill-teal">try</span> to <span className="pill-teal">do</span> this, it<span className="pill-teal">'s</span> likely you<span className="pill-teal">'ll miss</span> the train, even if you <span className="pill-teal">start</span> right away.</li>
 
         </ul>
 
@@ -172,8 +172,8 @@ export default function Although(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>MUCH as i would LIKE to STAY, i REALly must GO HOME NOW.</li>
-          <li className="list-none">I would like to stay, but I have to go home now.</li>
+          <li>MUCH as i <span className="pill-teal">would LIKE</span> to <span className="pill-teal">STAY,</span> i REALly <span className="pill-teal">must GO</span> HOME NOW.</li>
+          <li className="list-none">I <span className="pill-teal">would like</span> to <span className="pill-teal">stay,</span> but I <span className="pill-teal">have</span> to <span className="pill-teal">go</span> home now.</li>
 
         </ul>
 
@@ -185,8 +185,8 @@ export default function Although(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>while i underSTAND your POINT of VIEW, i CANnot aGREE with your deCISion.</li>
-          <li className="list-none">I see your point, but I don't agree with what you decided to do.</li>
+          <li>while i <span className="pill-teal">underSTAND</span> your POINT of VIEW, i <span className="pill-teal">CANnot aGREE</span> with your deCISion.</li>
+          <li className="list-none">I <span className="pill-teal">see</span> your point, but I <span className="pill-teal">don't agree</span> with what you <span className="pill-teal">decided</span> to <span className="pill-teal">do.</span></li>
 
         </ul>
 
@@ -198,8 +198,8 @@ export default function Although(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li id="">the uniVERsity acCEPTed the proPOsal, al<strong>be</strong>it with CERtain reserVAtions.</li>
-          <li className="list-none">The university said yes to the proposal, but there were a few things that they were unsure about.</li>
+          <li id="">the uniVERsity <span className="pill-teal">acCEPTed</span> the proPOsal, al<strong>be</strong>it with CERtain reserVAtions.</li>
+          <li className="list-none">The university <span className="pill-teal">said</span> yes to the proposal, but there <span className="pill-teal">were</span> a few things that they <span className="pill-teal">were</span> unsure about.</li>
 
         </ul>
 

@@ -45,11 +45,11 @@ export default function GRATEful(): React.JSX.Element {
 
         <ul className="list-square">
       
-          <li id="ADjective">i am DEEPly GRATEful for your supPORT during this DIFFicult TIME.</li>
-          <li className="margin-bottom-20 list-none">I appreciate your help during this hard time.</li>
+          <li id="ADjective">i <span className="pill-teal">am</span> DEEPly GRATEful for your supPORT during this DIFFicult TIME.</li>
+          <li className="margin-bottom-20 list-none">I <span className="pill-teal">appreciate</span> your help during this hard time.</li>
 
-          <li>she FELT GRATEful for the WARM hospiTALity of her HOSTS.</li>
-          <li className="list-none">She was thankful for the kindness of her hosts.</li>
+          <li>she <span className="pill-teal">FELT</span> GRATEful for the WARM hospiTALity of her HOSTS.</li>
+          <li className="list-none">She <span className="pill-teal">was</span> thankful for the kindness of her hosts.</li>
       
         </ul>
 
@@ -88,14 +88,14 @@ export default function GRATEful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li id="NOUN">the SIMplest WAY to exPRESS your GRATitude is by SAYing THANK YOU.</li>
-          <li className="margin-bottom-20 list-none">The simplest way to express your gratitude is to say "thank you."</li>
+          <li id="NOUN">the SIMplest WAY to <span className="pill-teal">exPRESS</span> your GRATitude <span className="pill-teal">is</span> by <span className="pill-teal">SAYing</span> <span className="pill-teal">THANK</span> YOU.</li>
+          <li className="margin-bottom-20 list-none">The simplest way to <span className="pill-teal">express</span> your gratitude is to <span className="pill-teal">say</span> <span className="pill-teal">"thank</span> you."</li>
 
-          <li>a DEEP SENSE of GRATEfulness FILLED her HEART when she SAW her FAMILy SAFE.</li>
-          <li className="margin-bottom-20 list-none">She felt really thankful when she saw that her family was safe.</li>
+          <li>a DEEP SENSE of GRATEfulness <span className="pill-teal">FILLED</span> her HEART when she <span className="pill-teal">SAW</span> her FAMILy SAFE.</li>
+          <li className="margin-bottom-20 list-none">She <span className="pill-teal">felt</span> really thankful when she <span className="pill-teal">saw</span> that her family <span className="pill-teal">was</span> safe.</li>
 
-          <li id="ADverb">he GRATEfully acCEPTed the OFFer of a HOT MEAL.</li>
-          <li className="margin-bottom-20 list-none">He was thankful for the offer of a hot meal.</li>
+          <li id="ADverb">he GRATEfully <span className="pill-teal">acCEPTed</span> the OFFer of a HOT MEAL.</li>
+          <li className="margin-bottom-20 list-none">He <span className="pill-teal">was</span> thankful for the offer of a hot meal.</li>
 
         </ul>
 
@@ -115,8 +115,8 @@ export default function GRATEful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>we were THANKful that the STORM PASSED without CAUSing any DAMage.</li>
-          <li className="list-none">We were glad the storm passed and there was no damage.</li>
+          <li>we <span className="pill-teal">were</span> THANKful that the STORM <span className="pill-teal">PASSED</span> without <span className="pill-teal">CAUSing</span> any DAMage.</li>
+          <li className="list-none">We <span className="pill-teal">were</span> glad the storm <span className="pill-teal">passed</span> and there <span className="pill-teal">was</span> no damage.</li>
 
         </ul>
 
@@ -128,8 +128,8 @@ export default function GRATEful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>the COMpany is HIGHly apPREciative of your HARD WORK and dediCAtion.</li>
-          <li className="list-none">The company really appreciates how hard you work and how dedicated you are.</li>
+          <li>the COMpany <span className="pill-teal">is</span> HIGHly apPREciative of your HARD WORK and dediCAtion.</li>
+          <li className="list-none">The company really <span className="pill-teal">appreciates</span> how hard you <span className="pill-teal">work</span> and how dedicated you <span className="pill-teal">are.</span></li>
 
         </ul>
 
@@ -141,8 +141,8 @@ export default function GRATEful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>i would be MUCH obLIGED if you could SEND me the PROject DEtails.</li>
-          <li className="list-none">I would really appreciate it if you could send me the details about the project.</li>
+          <li>i <span className="pill-teal">would be</span> MUCH obLIGED if you <span className="pill-teal">could SEND</span> me the PROject DEtails.</li>
+          <li className="list-none">I <span className="pill-teal">would</span> really <span className="pill-teal">appreciate</span> it if you <span className="pill-teal">could send</span> me the details about the project.</li>
 
         </ul>
 
@@ -154,8 +154,8 @@ export default function GRATEful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>i am forEVer inDEBTed to the DOCtors who SAVED my LIFE.</li>
-          <li className="list-none">I owe a great deal of gratitude to the doctors who saved my life.</li>
+          <li>i <span className="pill-teal">am</span> forEVer inDEBTed to the DOCtors who <span className="pill-teal">SAVED</span> my LIFE.</li>
+          <li className="list-none">I <span className="pill-teal">owe</span> a great deal of gratitude to the doctors who <span className="pill-teal">saved</span> my life.</li>
 
         </ul>
 
@@ -167,8 +167,8 @@ export default function GRATEful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>she did NOT WANT to be beHOLDen to ANyone for her fiNANcial sucCESS.</li>
-          <li className="list-none">She didn't want to depend on others for financial success.</li>
+          <li>she <span className="pill-teal">did NOT WANT</span> to <span className="pill-teal">be beHOLDen</span> to ANyone for her fiNANcial sucCESS.</li>
+          <li className="list-none">She <span className="pill-teal">didn't want</span> to <span className="pill-teal">depend on</span> others for financial success.</li>
 
         </ul>
 

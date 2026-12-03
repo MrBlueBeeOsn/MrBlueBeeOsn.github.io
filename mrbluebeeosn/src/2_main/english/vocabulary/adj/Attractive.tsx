@@ -49,11 +49,11 @@ export default function atTRACtive(): React.JSX.Element {
 
         <ul className="list-square">
       
-          <li id="ADjective">the NEW JOB OFfer CAME with a VERy atTRACtive SALary.</li>
-          <li className="margin-bottom-20 list-none">The new job offer included a very good salary.</li>
+          <li id="ADjective">the NEW JOB OFfer <span className="pill-teal">CAME</span> with a VERy atTRACtive SALary.</li>
+          <li className="margin-bottom-20 list-none">The new job offer <span className="pill-teal">included</span> a very good salary.</li>
 
-          <li>he has a VERy atTRACtive SMILE.</li>
-          <li className="list-none">He has a very handsome smile.</li>
+          <li>he <span className="pill-teal">has</span> a VERy atTRACtive SMILE.</li>
+          <li className="list-none">He <span className="pill-teal">has</span> a very handsome smile.</li>
       
         </ul>
 
@@ -92,17 +92,17 @@ export default function atTRACtive(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li id="NOUN">the Eiffel TOWer is a MAjor TOUrist atTRACtion in PARis.</li>
-          <li className="margin-bottom-20 list-none">The Eiffel Tower is a popular tourist destination in Paris.</li>
+          <li id="NOUN">the Eiffel TOWer <span className="pill-teal">is</span> a MAjor TOUrist atTRACtion in PARis.</li>
+          <li className="margin-bottom-20 list-none">The Eiffel Tower <span className="pill-teal">is</span> a popular tourist destination in Paris.</li>
 
-          <li>the PHYSical atTRACtiveness of the PROduct deSIGN HELPED inCREASE SALES.</li>
-          <li className="margin-bottom-20 list-none">The design of the product made it more attractive to customers, which helped sales.</li>
+          <li>the PHYSical atTRACtiveness of the PROduct deSIGN <span className="pill-teal">HELPED inCREASE</span> SALES.</li>
+          <li className="margin-bottom-20 list-none">The design of the product <span className="pill-teal">made</span> it more attractive to customers, which <span className="pill-teal">helped</span> sales.</li>
 
-          <li id="VERB">BRIGHT COLors OFten atTRACT BUTterflies to the GARden.</li>
-          <li className="margin-bottom-20 list-none">Bright colors attract butterflies to your garden.</li>
+          <li id="VERB">BRIGHT COLors OFten <span className="pill-teal">atTRACT</span> BUTterflies to the GARden.</li>
+          <li className="margin-bottom-20 list-none">Bright colors <span className="pill-teal">attract</span> butterflies to your garden.</li>
 
-          <li id="ADverb">the TAble was atTRACtively DEcorated with FLOWers and CANdles.</li>
-          <li className="list-none">The table was beautifully decorated with flowers and candles.</li>
+          <li id="ADverb">the TAble <span className="pill-teal">was</span> atTRACtively <span className="pill-teal">DEcorated</span> with FLOWers and CANdles.</li>
+          <li className="list-none">The table <span className="pill-teal">was</span> beautifully <span className="pill-teal">decorated</span> with flowers and candles.</li>
 
         </ul>
 
@@ -122,8 +122,8 @@ export default function atTRACtive(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>the iDEa of a LONG vaCAtion is VERy apPEALing to me RIGHT NOW.</li>
-          <li className="list-none">I really want to take a long vacation.</li>
+          <li>the iDEa of a LONG vaCAtion <span className="pill-teal">is</span> VERy apPEALing to me RIGHT NOW.</li>
+          <li className="list-none">I really <span className="pill-teal">want</span> to <span className="pill-teal">take</span> a long vacation.</li>
 
         </ul>
 
@@ -135,8 +135,8 @@ export default function atTRACtive(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>the TROPical Island has an alLURing ATmosphere that DRAWS VISitors <strong>ever</strong>y YEAR.</li>
-          <li className="list-none">The Tropical Island has a beautiful setting that brings visitors back every year.</li>
+          <li>the TROPical Island <span className="pill-teal">has</span> an alLURing ATmosphere that <span className="pill-teal">DRAWS</span> VISitors <strong>ever</strong>y YEAR.</li>
+          <li className="list-none">The Tropical Island <span className="pill-teal">has</span> a beautiful setting that <span className="pill-teal">brings</span> visitors back every year.</li>
 
         </ul>
 
@@ -148,8 +148,8 @@ export default function atTRACtive(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>her CAPtivating perFORmance HELD the AUdience’s atTENtion un<strong>til</strong> the VERy END.</li>
-          <li className="list-none">The audience was captivated by her performance, which kept their attention until the very end.</li>
+          <li>her CAPtivating perFORmance <span className="pill-teal">HELD</span> the AUdience’s atTENtion un<strong>til</strong> the VERy END.</li>
+          <li className="list-none">The audience <span className="pill-teal">was captivated</span> by her performance, which <span className="pill-teal">kept</span> their attention until the very end.</li>
 
         </ul>
 
@@ -161,8 +161,8 @@ export default function atTRACtive(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>we STAYED in a CHARMing LITtle COTtage by the SEA.</li>
-          <li className="list-none">We stayed in a small, charming cottage near the sea.</li>
+          <li>we <span className="pill-teal">STAYED</span> in a CHARMing LITtle COTtage by the SEA.</li>
+          <li className="list-none">We <span className="pill-teal">stayed</span> in a small, charming cottage near the sea.</li>
 
         </ul>
 
@@ -174,8 +174,8 @@ export default function atTRACtive(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>the SPEAker had an enGAging persoNALity that MADE the LECture enJOYable.</li>
-          <li className="list-none">The speaker had a great personality that made everyone enjoy the lecture!</li>
+          <li>the SPEAker <span className="pill-teal">had</span> an enGAging persoNALity that <span className="pill-teal">MADE</span> the LECture enJOYable.</li>
+          <li className="list-none">The speaker <span className="pill-teal">had</span> a great personality that <span className="pill-teal">made</span> everyone <span className="pill-teal">enjoy</span> the lecture!</li>
 
         </ul>
 
@@ -187,8 +187,8 @@ export default function atTRACtive(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>i FOUND the docuMENtary a<strong>bout</strong> DEEP-SEA CREAtures ABsolutely FAScinating.</li>
-          <li className="list-none">I thought the documentary about deep-sea life was really interesting.</li>
+          <li>i <span className="pill-teal">FOUND</span> the docuMENtary a<strong>bout</strong> DEEP-SEA CREAtures ABsolutely FAScinating.</li>
+          <li className="list-none">I <span className="pill-teal">thought</span> the documentary about deep-sea life <span className="pill-teal">was</span> really interesting.</li>
 
         </ul>
 

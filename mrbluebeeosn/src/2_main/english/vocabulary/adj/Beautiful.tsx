@@ -49,14 +49,14 @@ export default function BEAUtiful(): React.JSX.Element {
 
         <ul className="list-square">
       
-          <li id="ADjective">the SUNset <strong>o</strong>ver the Ocean was TRUly BEAUtiful.</li>
-          <li className="margin-bottom-20 list-none">It was beautiful to see the sun setting over the ocean.</li>
+          <li id="ADjective">the SUNset <strong>o</strong>ver the Ocean <span className="pill-teal">was</span> TRUly BEAUtiful.</li>
+          <li className="margin-bottom-20 list-none">It <span className="pill-teal">was</span> beautiful to <span className="pill-teal">see</span> the sun <span className="pill-teal">setting over</span> the ocean.</li>
 
           <li>WHAT a BEAUtiful SUNset!</li>
           <li className="margin-bottom-20 list-none">Wow, what a gorgeous sunset!</li>
 
-          <li>the POet WROTE a<strong>bout</strong> the BEAUteous STARS in the NIGHT SKY.</li>
-          <li className="list-none">The poet wrote about how beautiful the stars looked in the night sky.</li>
+          <li>the POet <span className="pill-teal">WROTE</span> a<strong>bout</strong> the BEAUteous STARS in the NIGHT SKY.</li>
+          <li className="list-none">The poet <span className="pill-teal">wrote</span> about how beautiful the stars <span className="pill-teal">looked</span> in the night sky.</li>
       
         </ul>
 
@@ -95,17 +95,17 @@ export default function BEAUtiful(): React.JSX.Element {
 
         <ul className="list-square">
           
-          <li id="NOUN">the BEAUty of the LANDscape TOOK my BREATH aWAY.</li>
-          <li className="margin-bottom-20 list-none">The beauty of the landscape was so amazing that I was very impressed.</li>
+          <li id="NOUN">the BEAUty of the LANDscape <span className="pill-teal">TOOK</span> my BREATH aWAY.</li>
+          <li className="margin-bottom-20 list-none">The beauty of the landscape <span className="pill-teal">was</span> so amazing that I <span className="pill-teal">was</span> very impressed.</li>
 
-          <li>the proFESsional beauTIcian prePARED the ACtors for the FILM.</li>
-          <li className="margin-bottom-20 list-none">The professional makeup artist prepared the actors for the movie.</li>
+          <li>the proFESsional beauTIcian <span className="pill-teal">prePARED</span> the ACtors for the FILM.</li>
+          <li className="margin-bottom-20 list-none">The professional makeup artist <span className="pill-teal">prepared</span> the actors for the movie.</li>
 
-          <li id="VERB">they deCIded to BEAUtify the GARden with SEAsonal FLOWers.</li>
-          <li className="margin-bottom-20 list-none">They decided to add some flowers to their garden to make it look more beautiful.</li>
+          <li id="VERB">they <span className="pill-teal">deCIded</span> to <span className="pill-teal">BEAUtify</span> the GARden with SEAsonal FLOWers.</li>
+          <li className="margin-bottom-20 list-none">They <span className="pill-teal">decided</span> to <span className="pill-teal">add</span> some flowers to their garden to <span className="pill-teal">make</span> it <span className="pill-teal">look</span> more beautiful.</li>
 
-          <li id="ADverb">the MUsic was BEAUtifully comPOSED and MOVED the enTIre AUdience.</li>
-          <li className="list-none">The music was beautifully composed and it moved everyone in the audience.</li>
+          <li id="ADverb">the MUsic <span className="pill-teal">was</span> BEAUtifully <span className="pill-teal">comPOSED</span> and <span className="pill-teal">MOVED</span> the enTIre AUdience.</li>
+          <li className="list-none">The music <span className="pill-teal">was</span> beautifully <span className="pill-teal">composed</span> and it <span className="pill-teal">moved</span> everyone in the audience.</li>
 
         </ul>
 
@@ -125,8 +125,8 @@ export default function BEAUtiful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>the BRIDE LOOKED ABsolutely GORgeous in her LACE GOWN.</li>
-          <li className="list-none">The wedding dress the bride wore made her look absolutely gorgeous.</li>
+          <li>the BRIDE <span className="pill-teal">LOOKED</span> ABsolutely GORgeous in her LACE GOWN.</li>
+          <li className="list-none">The wedding dress the bride <span className="pill-teal">wore</span> <span className="pill-teal">made</span> her <span className="pill-teal">look</span> absolutely gorgeous.</li>
 
         </ul>
 
@@ -138,8 +138,8 @@ export default function BEAUtiful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>the PENThouse OFfers a STUNning VIEW of the CIty SKYline.</li>
-          <li className="list-none">The penthouse has a great view of the city skyline.</li>
+          <li>the PENThouse <span className="pill-teal">OFfers</span> a STUNning VIEW of the CIty SKYline.</li>
+          <li className="list-none">The penthouse <span className="pill-teal">has</span> a great view of the city skyline.</li>
 
         </ul>
 
@@ -151,8 +151,8 @@ export default function BEAUtiful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>the muSEum disPLAYED a colLECtion of exQUISite HAND-PAINted ceRAMics.</li>
-          <li className="list-none">The museum put on a show of beautiful hand-painted ceramics.</li>
+          <li>the muSEum <span className="pill-teal">disPLAYED</span> a colLECtion of exQUISite HAND-PAINted ceRAMics.</li>
+          <li className="list-none">The museum <span className="pill-teal">put on</span> a show of beautiful hand-painted ceramics.</li>
 
         </ul>
 
@@ -164,8 +164,8 @@ export default function BEAUtiful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>we had a LOVEly afterNOON WALKing through the boTANical GARdens.</li>
-          <li className="list-none">We had a wonderful afternoon walking through the botanical gardens.</li>
+          <li>we <span className="pill-teal">had</span> a LOVEly afterNOON <span className="pill-teal">WALKing</span> through the boTANical GARdens.</li>
+          <li className="list-none">We <span className="pill-teal">had</span> a wonderful afternoon <span className="pill-teal">walking</span> through the botanical gardens.</li>
 
         </ul>
 
@@ -177,8 +177,8 @@ export default function BEAUtiful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>she GAVE a RAdiant SMILE that INstantly BRIGHtened the ROOM.</li>
-          <li className="list-none">She smiled so brightly that it immediately made the room feel lighter and more welcoming.</li>
+          <li>she <span className="pill-teal">GAVE</span> a RAdiant SMILE that INstantly <span className="pill-teal">BRIGHtened</span> the ROOM.</li>
+          <li className="list-none">She <span className="pill-teal">smiled</span> so brightly that it immediately <span className="pill-teal">made</span> the room <span className="pill-teal">feel</span> lighter and more welcoming.</li>
 
         </ul>
 
@@ -190,8 +190,8 @@ export default function BEAUtiful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>the NEW FURniture was CHOsen for PUREly aesTHETic REAsons.</li>
-          <li className="list-none">The new furniture's main reason for being chosen was its beautiful appearance.</li>
+          <li>the NEW FURniture <span className="pill-teal">was CHOsen</span> for PUREly aesTHETic REAsons.</li>
+          <li className="list-none">The new furniture's main reason for <span className="pill-teal">being chosen</span> <span className="pill-teal">was</span> its beautiful appearance.</li>
 
         </ul>
 
@@ -203,8 +203,8 @@ export default function BEAUtiful(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>the magNIFicent ARchitecture of the caTHEdral DATES BACK to the TWELFTH CENtury.</li>
-          <li className="list-none">The cathedral was built in the 1200s and has a very beautiful design.</li>
+          <li>the magNIFicent ARchitecture of the caTHEdral <span className="pill-teal">DATES BACK</span> to the TWELFTH CENtury.</li>
+          <li className="list-none">The cathedral <span className="pill-teal">was built</span> in the 1200s and <span className="pill-teal">has</span> a very beautiful design.</li>
 
         </ul>
 
