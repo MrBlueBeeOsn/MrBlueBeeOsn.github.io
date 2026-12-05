@@ -477,7 +477,7 @@ export default function GrammarIndex(): React.JSX.Element {
             Modern Grammar
         ============================= */}
 
-        <div className="sub-box">
+        {/* <div className="sub-box">
       
           <p id="Modern-Grammar"><mark className="highlight-secondary-padding-2-4">Modern Grammar</mark></p>
 
@@ -551,7 +551,7 @@ export default function GrammarIndex(): React.JSX.Element {
 
           </ul>
 
-        </div>
+        </div> */}
 
         <div className="sub-box">
       
@@ -607,6 +607,26 @@ export default function GrammarIndex(): React.JSX.Element {
 
         </div>
 
+        <div className="sub-box">
+
+          {/* =============================
+              ADjective
+          ============================= */}
+      
+          <p id="adjective-terms"><mark className="highlight-secondary-padding-2-4">ADjectives</mark></p>
+
+          <ul className="list-border1">
+            
+            <li>
+              <div className="li-content">
+                <Link to="/grammar/recognizing-adjectives">Recognizing ADJECTIVES</Link>
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+
       
       </div>
 
@@ -650,33 +670,6 @@ export default function GrammarIndex(): React.JSX.Element {
 
         </div>
 
-        <div className="sub-box">
-
-          {/* =============================
-              ADjective
-          ============================= */}
-      
-          <p id="adjective-terms"><mark className="highlight-secondary-padding-2-4">ADjectives</mark></p>
-
-          <ul className="list-border1">
-            
-            <li>
-              <div className="li-content">
-                <Link to="/grammar/recognizing-adjectives">Recognizing ADJECTIVES</Link>
-              </div>
-            </li>
-
-          </ul>
-
-        </div>
-
-        
-
-      
-      </div>
-
-      <div className="flex-container margin-top-20">
-                    
         {/* =============================
             WH Questions
         ============================= */}
@@ -703,8 +696,13 @@ export default function GrammarIndex(): React.JSX.Element {
 
         </div>
 
+        
+
+        
+
       
       </div>
+
       
 
       {/* <VERBSADDS /> */}

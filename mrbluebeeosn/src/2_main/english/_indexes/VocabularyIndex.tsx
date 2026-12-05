@@ -90,6 +90,10 @@ export default function VocabularyIndex(): React.JSX.Element {
 					<ul className="list-border1">
 
 						<li>
+							<Link to="/vocabulary/READ">READ</Link> 	
+						</li>
+						
+						<li>
               <div className="li-content">
                 <Link to="/tieng-anh/gerunds-and-infinitives">V-ing & to-V</Link>
               </div>
@@ -149,15 +153,13 @@ export default function VocabularyIndex(): React.JSX.Element {
 						FInite VERB
 				============================= */}
 
-				<details className="sub-box-fix">
+				{/* <details className="sub-box-fix">
 			
 					<summary id="FInite-FORMS"><mark className="highlight-secondary-padding-2-4">FInite VERB</mark></summary>
 
 					<ul className="list-border1">
 
-						<li>
-							<Link to="/vocabulary/READ">READ</Link> 	
-						</li>
+						
 						
 						
 						<li>
@@ -174,15 +176,15 @@ export default function VocabularyIndex(): React.JSX.Element {
 
 					</ul>
 
-				</details>
+				</details> */}
 
 				{/* =============================
-							prepoSITion PHRASE
+							prepoSITion
 					============================= */}
 
 				<details className="sub-box-fix">
 			
-					<summary id="prepoSITion-PHRASE"><mark className="highlight-secondary-padding-2-4">prepoSITion PHRASE</mark></summary>
+					<summary id="prepoSITion-PHRASE"><mark className="highlight-secondary-padding-2-4">prepoSITion</mark></summary>
 
 					<ul className="list-border1">
 

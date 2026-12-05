@@ -15,7 +15,7 @@ export default function READ1(): React.JSX.Element {
 
     <article>
     
-      <h4><HashLink smooth to="/vocabulary#FInite-FORMS"><mark className="highlight-tertiary-padding-4-8">FInite FORMS</mark></HashLink></h4>
+      <h4><HashLink smooth to="/vocabulary#verbs-terms"><mark className="highlight-tertiary-padding-4-8">VERBS</mark></HashLink></h4>
       
       <h1 className="margin-y-50 text-center">READ</h1>
 
@@ -56,7 +56,7 @@ export default function READ1(): React.JSX.Element {
           </tbody>
         </table>
 
-      <h4 className="margin-y-40">1. Plain present form: read /riːd/</h4>
+      <h4 className="margin-y-40">V1. Plain present form: read /riːd/</h4>
           
       <p className="text-indent-whole">– Used for the present tense with all other subject persons and numbers.</p>
       
@@ -69,7 +69,7 @@ export default function READ1(): React.JSX.Element {
         </ul>
 
       
-      <h4 className="margin-y-40">Plain form: read /riːd/</h4>
+      <h4 className="margin-y-40">V1. Plain form: read /riːd/</h4>
           
       <p className="text-indent-whole">– Used as the base for inflected constructions, including imperative, subjunctive, and infinitival clauses.</p>
       
@@ -83,7 +83,7 @@ export default function READ1(): React.JSX.Element {
         </ul>
       
       
-      <h4 className="margin-y-40">2. Preterite form: READ /rɛd/</h4>
+      <h4 className="margin-y-40">V2. Preterite form: READ /rɛd/</h4>
           
       <p className="text-indent-whole">– Used exclusively for the independent past tense literal or modal contexts.</p>
       
@@ -96,7 +96,7 @@ export default function READ1(): React.JSX.Element {
         </ul>
 
       
-      <h4 className="margin-y-40">3. Past participle form: read /rɛd/ </h4>
+      <h4 className="margin-y-40">V3. Past participle form: read /rɛd/ </h4>
           
       <p className="text-indent-whole">– Used in perfective aspects and passive voice constructions.</p>
       
@@ -109,7 +109,7 @@ export default function READ1(): React.JSX.Element {
         </ul>
       
       
-      <h4 className="margin-y-40">4. Gerund-participle form: reading /riːdɪŋ/</h4>
+      <h4 className="margin-y-40">V4. Gerund-participle form: reading /riːdɪŋ/</h4>
           
       <p className="text-indent-whole">– A unified form representing the single inflectional shape historically divided into gerunds and present participles.</p>
       
@@ -122,7 +122,7 @@ export default function READ1(): React.JSX.Element {
         </ul>
 
       
-      <h4 className="margin-y-40">5. 3rd singular present form: reads /riːdz/</h4>
+      <h4 className="margin-y-40">V5. 3rd singular present form: reads /riːdz/</h4>
           
       <p className="text-indent-whole">– Used for the present tense with a third-person singular subject.</p>
       

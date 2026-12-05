@@ -378,7 +378,7 @@ export default function reSPOND1(): React.JSX.Element {
 						defiNITion
 			============================= */}
 
-			<h4 className="margin-bottom-30 text-center" id="defiNITion">defiNITion</h4>
+			<h4 className="margin-y-30 text-center" id="defiNITion">defiNITion</h4>
 
 			<div className="text-border1 padding-top-20 padding-bottom-10 highlight-238-padding-4-8 bee-container">
 
