@@ -391,10 +391,10 @@ const Posts = lazy(() => import('@/data/Posts'));
 
 	
 	
-	const When = lazy(() => import('@/2_main/english/vocabulary/prepoSITion/When'));
-	const If = lazy(() => import('@/2_main/english/vocabulary/prepoSITion/If'));
-	const Although = lazy(() => import('@/2_main/english/vocabulary/prepoSITion/Although'));
-	const Because = lazy(() => import('@/2_main/english/vocabulary/prepoSITion/Because'));
+	const When = lazy(() => import('@/2_main/english/vocabulary/clauses/When'));
+	const If = lazy(() => import('@/2_main/english/vocabulary/clauses/If'));
+	const Although = lazy(() => import('@/2_main/english/vocabulary/clauses/Although'));
+	const Because = lazy(() => import('@/2_main/english/vocabulary/clauses/Because'));
 	
 	
 
