@@ -215,7 +215,7 @@ export default function perHAPS1(): React.JSX.Element {
 
           <ol>
 
-            <li value="1"><Link to="/vocabulary/MAYbe-1">MAYbe</Link> we can gO OUT for DINner toNIGHT.</li>
+            <li value="1"><Link to="/vocabulary/MAYbe-1">MAYbe</Link> we can GO OUT for DINner toNIGHT.</li>
             <li className="list-none">Maybe we could go out to eat tonight.</li>
             <li className="list-none margin-bottom-20"><span className="highlight-255-padding-0-4">Maybe: It's more common</span> and often used in everyday conversation.</li>
 

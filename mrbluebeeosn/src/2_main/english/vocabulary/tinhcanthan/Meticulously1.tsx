@@ -159,7 +159,7 @@ export default function meTICulously1(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>he CARElessly threw aWAY the LETter.</li>
+          <li>he CARElessly THREW aWAY the LETter.</li>
           <li className="margin-bottom-20 list-none">He threw the letter away without caring about it.</li>
 
           <li>she HAStily FINished her WORK.</li>

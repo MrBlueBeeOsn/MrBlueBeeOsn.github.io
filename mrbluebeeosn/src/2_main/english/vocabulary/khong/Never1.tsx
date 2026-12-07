@@ -171,11 +171,11 @@ export default function NEVer1(): React.JSX.Element {
         </strong>
       </p>
 
-      <p className="text-indent-whole">Imagine a sign that says "NEVer giVE UP" (Never give up); it might make you think of persevering in pursuit of your goals.</p>
+      <p className="text-indent-whole">Imagine a sign that says "NEVer GIVE UP" (Never give up); it might make you think of persevering in pursuit of your goals.</p>
 
         <ul className="list-square">
 
-          <li><strong>ever</strong>y TIME i FEEL like GIVing UP, i THINK of the "NEVer giVE UP" SIGN and KEEP GOing.</li>
+          <li><strong>ever</strong>y TIME i FEEL like GIVing UP, i THINK of the "NEVer GIVE UP" SIGN and KEEP GOing.</li>
           <li className="list-none">Whenever I feel like throwing in the towel, I think of the "Never Give Up" motto. Sign and keep going.</li>
 
         </ul>

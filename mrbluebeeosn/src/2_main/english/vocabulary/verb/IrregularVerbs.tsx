@@ -411,7 +411,7 @@ export default function IrregularVerbs(): React.JSX.Element {
 					<li className="list-none">She <span className="pill-teal">went</span> to the nearby park yesterday to take pictures of the kites.</li>
 					<li className="margin-bottom-20 list-none">Use ⏳ the Simple Past Tense with the form "CAME" to indicate an action that occurred and was completed in the past.</li>
 			
-					<li>they <span className="pill-teal">have come UP</span> with a NEW STRATegy for the WEB PROJect.</li>
+					<li>they <span className="pill-teal">have COME UP</span> with a NEW STRATegy for the WEB PROJect.</li>
 					<li className="list-none">The team <span className="pill-teal">has created</span> a new plan for the website project.</li>
 					<li className="list-none">This structure uses 📏 the Present Perfect Tense with "have come" to describe an action that has been completed and is related to the present.</li>
 			
@@ -1209,7 +1209,7 @@ export default function IrregularVerbs(): React.JSX.Element {
 					<li className="list-none">Every morning, he <span className="pill-teal">swims</span> in the pool.</li>
 					<li className="margin-bottom-20 list-none">Use ⏳ the Present Simple Tense in the SWIMS form (for the third-person singular subject “he”) to refer to habits or events that occur regularly.</li>
 			
-					<li>she <span className="pill-teal">SWAM across</span> the RIVer YESterday.</li>
+					<li>she <span className="pill-teal">SWAM</span> across the RIVer YESterday.</li>
 					<li className="list-none">She <span className="pill-teal">was</span> able to <span className="pill-teal">swim</span> across the river yesterday.</li>
 					<li className="margin-bottom-20 list-none">Use ⏳ the Simple Past Tense with the SWAM pattern to describe an action that began and ended in the past.</li>
 			
@@ -1289,7 +1289,7 @@ export default function IrregularVerbs(): React.JSX.Element {
 					<li className="list-none">She <span className="pill-teal">looked</span> beautiful in a lovely dress at last night's party.</li>
 					<li className="margin-bottom-20 list-none">Use ⏳ the Simple Past Tense with the form “wore” to indicate an action that occurred and was completely finished in the past.</li>
 			
-					<li>this PAIR of SHOES <span className="pill-teal">has been worN OUT</span> comPLETely.</li>
+					<li>this PAIR of SHOES <span className="pill-teal">has been WORN OUT</span> comPLETely.</li>
 					<li className="list-none">These shoes <span className="pill-teal">are</span> completely <span className="pill-teal">torn up.</span></li>
 					<li className="list-none">This structure uses 📏 the Present Perfect Passive Tense with the verb phrase “worn out” (where ‘out’ is the adverb immediately following “worn”), referring to an action that has been completed and has left a result in the present.</li>
 			
@@ -1456,9 +1456,9 @@ export default function IrregularVerbs(): React.JSX.Element {
 					<li className="list-none">He <span className="pill-teal">throws</span> the ball to his dog in the park.</li>
 					<li className="margin-bottom-20 list-none">Use ⏳ the Present Simple Tense with the form “THROWS” (for the third-person singular subject “he”) to indicate a habit or an action that occurs frequently.</li>
 			
-					<li>she <span className="pill-teal">threw aWAY</span> the OLD LETters LAST NIGHT.</li>
+					<li>she <span className="pill-teal">THREW aWAY</span> the OLD LETters LAST NIGHT.</li>
 					<li className="list-none">Last night, she <span className="pill-teal">threw away</span> the old letters.</li>
-					<li className="margin-bottom-20 list-none">Use ⏳ the Simple Past Tense with the form “threw” to refer to an action that occurred and was completed in the past (the phrase “threw aWAY” means “threw away”).</li>
+					<li className="margin-bottom-20 list-none">Use ⏳ the Simple Past Tense with the form “threw” to refer to an action that occurred and was completed in the past (the phrase “THREW aWAY” means “threw away”).</li>
 			
 					<li>the WINdow <span className="pill-teal">has been THROWN</span> Open by the WIND.</li>
 					<li className="list-none">The window <span className="pill-teal">is</span> open because the wind <span className="pill-teal">opened</span> it.</li>

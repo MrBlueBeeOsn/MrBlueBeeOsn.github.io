@@ -93,7 +93,7 @@ export default function Usually1(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li id="ADverb">i Usually geT UP at 7 AM.</li>
+          <li id="ADverb">i Usually GET UP at 7 AM.</li>
           <li className="margin-bottom-20 list-none">I typically get up at seven in the morning.</li>
 
           <li>we Usually GO to the MOvies on WEEKends.</li>

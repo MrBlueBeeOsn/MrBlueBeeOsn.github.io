@@ -93,7 +93,7 @@ export default function DELicately1(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li id="ADverb">she DELicately pickED UP the FRAGile VASE.</li>
+          <li id="ADverb">she DELicately PICKED UP the FRAGile VASE.</li>
           <li className="margin-bottom-20 list-none">Carefully, she picked up the delicate vase.</li>
 
           <li>he DELicately BROACHED the SUBject of MONey with his PARents.</li>

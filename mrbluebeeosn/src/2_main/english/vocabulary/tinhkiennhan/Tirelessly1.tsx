@@ -117,7 +117,7 @@ export default function TIRElessly1(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li id="ADjective">i'm TOO TIred to gO OUT toNIGHT.</li>
+          <li id="ADjective">i'm TOO TIred to GO OUT toNIGHT.</li>
           <li className="margin-bottom-20 list-none">I don't feel like going out tonight.</li>
           
           <li id="VERB">the LONG WALK TIred me OUT.</li>

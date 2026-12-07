@@ -59,7 +59,7 @@ export default function EDSounds(): React.JSX.Element {
 					</p>
 
 					<p className="example-sentence">
-							<span className="pill s">pickED UP</span> &nbsp;<span className="pill p">lookED UP</span> &nbsp;<span className="pill v">workED OUT</span>
+							<span className="pill s">PICKED UP</span> &nbsp;<span className="pill p">lookED UP</span> &nbsp;<span className="pill v">workED OUT</span>
 					</p>
 					
 					

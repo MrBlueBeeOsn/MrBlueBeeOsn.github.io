@@ -354,7 +354,7 @@ export default function creATE1(): React.JSX.Element {
 					<li className="margin-bottom-20 list-none">"to" is followed by a [Noun Phrase as a Complement] for the [Transitive Preposition] "to." For example: e WALKED <strong>to</strong> SCHOOL. • she LOOKED <strong>at</strong> the PICture.</li>
 					
 					<li className="list-none">◼ [<strong>InTRANsitive PrepoSITion</strong>] (Particles): OUT, IN, WITH, BACK</li>
-					<li className="margin-bottom-20 list-none">[InTRANsitive PrepoSITions] such as OUT, IN, UP, and BACK, when used alone, follow the verb to specify the direction of movement, scope of effect, intensity, or whether the action is ongoing or completed. For example: turN OFF the LIGHT. / he saT DOWN.</li>
+					<li className="margin-bottom-20 list-none">[InTRANsitive PrepoSITions] such as OUT, IN, UP, and BACK, when used alone, follow the verb to specify the direction of movement, scope of effect, intensity, or whether the action is ongoing or completed. For example: TURN OFF the LIGHT. / he saT DOWN.</li>
 
         </ol>
 

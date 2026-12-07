@@ -30,7 +30,7 @@ export default function rePEATedly2(): React.JSX.Element {
                                 
         <p className="example-sentence text-center">
           <span className="highlight-255-padding-0-4 text-border" >
-            <HashLink smooth to="#ASKED-to-turN-DOWN">ASKED ... to turN DOWN</HashLink>
+            <HashLink smooth to="#ASKED-to-TURN-DOWN">ASKED ... to TURN DOWN</HashLink>
           </span> &nbsp;
 
           <span className="highlight-255-padding-0-4 text-border">
@@ -103,7 +103,7 @@ export default function rePEATedly2(): React.JSX.Element {
 
       <ol className="margin-top-30 padding-left-30">
 
-        <li value="1" id="ASKED-to-turN-DOWN">she rePEATedly ASKED him to turN DOWN the MUsic.</li>
+        <li value="1" id="ASKED-to-TURN-DOWN">she rePEATedly ASKED him to TURN DOWN the MUsic.</li>
         <li className="list-none margin-bottom-20">She asked him over and over again to turn off the music.</li>
 
         <li value="2" id="FAILED">he rePEATedly FAILED his DRIving TEST.</li>

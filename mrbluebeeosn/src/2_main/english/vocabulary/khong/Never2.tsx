@@ -66,7 +66,7 @@ export default function NEVer2(): React.JSX.Element {
           </span> &nbsp;
 
           <span className="highlight-255-padding-0-4 text-border">
-            <HashLink smooth to="#giVE-UP-on">giVE UP on</HashLink>
+            <HashLink smooth to="#GIVE-UP-on">GIVE UP on</HashLink>
           </span> &nbsp;
 
         </p>
@@ -130,7 +130,7 @@ export default function NEVer2(): React.JSX.Element {
         <li value="9" id="in-my-LIFE-SEEN-such-a">i have NEVer in my LIFE SEEN such a BEAUtiful FLOWer.</li>
         <li className="list-none margin-bottom-20">I've never seen a flower like it. It's stunning!</li>
 
-        <li value="10" id="giVE-UP-on">NEVer giVE UP on your DREAMS.</li>
+        <li value="10" id="GIVE-UP-on">NEVer GIVE UP on your DREAMS.</li>
         <li className="list-none margin-bottom-20">Don't ever let anyone make you think you can't make your dreams a reality.</li>
 
       </ol>

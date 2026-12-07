@@ -119,7 +119,7 @@ export default function GerundsAndInfinitives(): React.JSX.Element {
 					</span> &nbsp;
 
 					<span className="highlight-255-padding-0-4 text-border">
-						<HashLink smooth to="#gO-ON">gO ON</HashLink>
+						<HashLink smooth to="#GO-ON">GO ON</HashLink>
 					</span> &nbsp;
 
 					<span className="highlight-255-padding-0-4 text-border">
@@ -164,7 +164,7 @@ export default function GerundsAndInfinitives(): React.JSX.Element {
 					</span> &nbsp;
 
 					<span className="highlight-255-padding-0-4 text-border">
-						<HashLink smooth to="#giVE-UP">giVE UP</HashLink>
+						<HashLink smooth to="#GIVE-UP">GIVE UP</HashLink>
 					</span> &nbsp;
 
 					<span className="highlight-255-padding-0-4 text-border">
@@ -548,7 +548,7 @@ export default function GerundsAndInfinitives(): React.JSX.Element {
 			
 				<ul className="list-square">
 			
-					<li>it <span className="pill-teal">beGAN RAINing</span> HEAVily JUST as we <span className="pill-teal">steppED OUT</span> of the RESTAUrant.</li>
+					<li>it <span className="pill-teal">beGAN RAINing</span> HEAVily JUST as we <span className="pill-teal">STEPPED OUT</span> of the RESTAUrant.</li>
 					<li className="list-none">It <span className="pill-teal">started raining</span> heavily just as we <span className="pill-teal">were leaving</span> the restaurant.</li>
 					<li className="margin-bottom-20 list-none">"It" is the subject. This structure is often used when describing a process or a natural event that begins to take place.</li>
 			
@@ -649,17 +649,17 @@ export default function GerundsAndInfinitives(): React.JSX.Element {
 				</ul>
 
 			 
-			<h4 className="margin-y-40" id="gO-ON">14. gO ON</h4>
+			<h4 className="margin-y-40" id="GO-ON">14. GO ON</h4>
 			
 				<ul className="list-square">
 			
 					<li><strong>af</strong>ter a SHORT COFfee BREAK, she <span className="pill-teal">wenT ON</span> <span className="pill-teal">WORKing</span> on the MONTHly TAX rePORTS.</li>
 					<li className="list-none">She <span className="pill-teal">took</span> a short break to <span className="pill-teal">drink</span> some coffee, and then she <span className="pill-teal">continued</span> to <span className="pill-teal">work</span> on the monthly tax reports.</li>
-					<li className="margin-bottom-20 list-none">"She" is the subject. The structure "gO ON + V-ing" is used to indicate the continuation of an action that was already in progress, without any interruption or change in activity.</li>
+					<li className="margin-bottom-20 list-none">"She" is the subject. The structure "GO ON + V-ing" is used to indicate the continuation of an action that was already in progress, without any interruption or change in activity.</li>
 			
 					<li>the acCOUNtant <span className="pill-teal">FINished reVIEWing</span> the INvoices and then <span className="pill-teal">wenT ON</span> to <span className="pill-teal">CHECK</span> the BANK STATEments.</li>
 					<li className="list-none">The accountant <span className="pill-teal">looked at</span> the invoices, and then the bank statements.</li>
-					<li className="list-none">"the acCOUNtant" is the subject. The "gO ON + to V" structure is used when one action or phase is completed and the speaker moves on to perform a new action or enter a new phase.</li>
+					<li className="list-none">"the acCOUNtant" is the subject. The "GO ON + to V" structure is used when one action or phase is completed and the speaker moves on to perform a new action or enter a new phase.</li>
 			
 				</ul>
 
@@ -773,11 +773,11 @@ export default function GerundsAndInfinitives(): React.JSX.Element {
 				</ul>
 			
 			
-			<h4 className="margin-y-40" id="giVE-UP">9. giVE UP</h4>
+			<h4 className="margin-y-40" id="GIVE-UP">9. GIVE UP</h4>
 			
 				<ul className="list-square">
 			
-					<li>he <span className="pill-teal">gaVE UP DRINKing</span> INstant COFfee and <span className="pill-teal">SWITCHED</span> enTIrely to traDITional PHIN BREWS.</li>
+					<li>he <span className="pill-teal">GAVE UP DRINKing</span> INstant COFfee and <span className="pill-teal">SWITCHED</span> enTIrely to traDITional PHIN BREWS.</li>
 					<li className="list-none">He <span className="pill-teal">stopped drinking</span> instant coffee. He started only drinking traditional coffee.</li>
 					<li className="list-none">He is the subject. After the verb phrase "give up," the following action must be in the -ing form (drinking), which indicates giving up or stopping a habit or action.</li>
 			
