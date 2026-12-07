@@ -5,9 +5,9 @@ import EyeIcon from '@/components/view/EyeIcon';
 import ViewCounter from '@/components/view/ViewCounter';
 import LikeButton from '@/components/like/LikeButton';
 
-export default function GRATEful(): React.JSX.Element {
+export default function GRATEful1(): React.JSX.Element {
 
-  const postId = "GRATEful";
+  const postId = "GRATEful1";
 
   return (<>
 

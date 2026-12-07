@@ -15,7 +15,7 @@ export default function Because(): React.JSX.Element {
 
     <article>
     
-      <h4><HashLink smooth to="/vocabulary#CLAUSE"><mark className="highlight-tertiary-padding-4-8">CLAUSE</mark></HashLink></h4>
+      <h4><HashLink smooth to="/vocabulary#ADverbs"><mark className="highlight-tertiary-padding-4-8">ADverbs</mark></HashLink></h4>
       
       <h1 className="margin-y-50 text-center">be<strong>cause</strong></h1>
 

@@ -5,9 +5,9 @@ import EyeIcon from '@/components/view/EyeIcon';
 import ViewCounter from '@/components/view/ViewCounter';
 import LikeButton from '@/components/like/LikeButton';
 
-export default function atTRACtive(): React.JSX.Element {
+export default function atTRACtive1(): React.JSX.Element {
 
-  const postId = "atTRACtive";
+  const postId = "atTRACtive1";
 
   return (<>
 

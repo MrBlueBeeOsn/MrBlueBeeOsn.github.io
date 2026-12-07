@@ -381,9 +381,9 @@ const Posts = lazy(() => import('@/data/Posts'));
 
 
 	// 6. Adjectives
-	const BEAUtiful = lazy(() => import('@/2_main/english/vocabulary/adj/BEAUtiful'));
-	const AtTRACtive = lazy(() => import('@/2_main/english/vocabulary/adj/atTRACtive'));
-	const GRATEful = lazy(() => import('@/2_main/english/vocabulary/adj/GRATEful'));
+	const BEAUtiful = lazy(() => import('@/2_main/english/vocabulary/adj/BEAUtiful1'));
+	const AtTRACtive = lazy(() => import('@/2_main/english/vocabulary/adj/atTRACtive1'));
+	const GRATEful = lazy(() => import('@/2_main/english/vocabulary/adj/GRATEful1'));
 
 
 
@@ -391,10 +391,10 @@ const Posts = lazy(() => import('@/data/Posts'));
 
 	
 	
-	const When = lazy(() => import('@/2_main/english/vocabulary/clauses/When'));
-	const If = lazy(() => import('@/2_main/english/vocabulary/clauses/If'));
-	const Although = lazy(() => import('@/2_main/english/vocabulary/clauses/Although'));
-	const Because = lazy(() => import('@/2_main/english/vocabulary/clauses/Because'));
+	const When = lazy(() => import('@/2_main/english/vocabulary/adverbs/When'));
+	const If = lazy(() => import('@/2_main/english/vocabulary/adverbs/If'));
+	const Although = lazy(() => import('@/2_main/english/vocabulary/adverbs/Although'));
+	const Because = lazy(() => import('@/2_main/english/vocabulary/adverbs/Because'));
 	
 	
 

@@ -184,7 +184,7 @@ export default function VocabularyIndex(): React.JSX.Element {
 
 				<details className="sub-box-fix">
 			
-					<summary id="CLAUSE"><mark className="highlight-secondary-padding-2-4">CLAUSE</mark></summary>
+					<summary id="ADverbs"><mark className="highlight-secondary-padding-2-4">ADverbs</mark></summary>
 
 					<ul className="list-border1">
 

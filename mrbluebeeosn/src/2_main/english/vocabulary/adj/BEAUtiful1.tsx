@@ -5,9 +5,9 @@ import EyeIcon from '@/components/view/EyeIcon';
 import ViewCounter from '@/components/view/ViewCounter';
 import LikeButton from '@/components/like/LikeButton';
 
-export default function BEAUtiful(): React.JSX.Element {
+export default function BEAUtiful1(): React.JSX.Element {
 
-  const postId = "BEAUtiful";
+  const postId = "BEAUtiful1";
 
   return (<>
 
