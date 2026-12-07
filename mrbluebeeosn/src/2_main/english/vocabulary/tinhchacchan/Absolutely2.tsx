@@ -34,7 +34,7 @@ export default function ABsolutely2(): React.JSX.Element {
           </span> &nbsp;
 
           <span className="highlight-255-padding-0-4 text-border">
-            <HashLink smooth to="#NECessary-to-HAVE">NECessary to HAVE</HashLink>
+            <HashLink smooth to="#NECessary-to-have">NECessary to have</HashLink>
           </span> &nbsp;
 
           <span className="highlight-255-padding-0-4 text-border">
@@ -106,7 +106,7 @@ export default function ABsolutely2(): React.JSX.Element {
         <li value="1" id="CERtain-that">i am ABsolutely CERtain that he will WIN the RACE.</li>
         <li className="list-none margin-bottom-20">He's definitely going to win the race.</li>
 
-        <li value="2" id="NECessary-to-HAVE">it is ABsolutely NECessary to HAVE a PASSport to TRAVel abROAD.</li>
+        <li value="2" id="NECessary-to-have">it is ABsolutely NECessary to have a PASSport to TRAVel abROAD.</li>
         <li className="list-none margin-bottom-20">You must have a passport to travel outside the country.</li>
 
         <li value="3" id="RIGHT-about">you are ABsolutely RIGHT a<strong>bout</strong> THAT.</li>
