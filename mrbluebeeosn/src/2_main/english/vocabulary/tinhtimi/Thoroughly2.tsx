@@ -118,7 +118,7 @@ export default function THORoughly2(): React.JSX.Element {
         <li value="5" id="MIXED">MAKE SURE the inGREdients are THORoughly MIXED be<strong>fore</strong> BAking.</li>
         <li className="list-none margin-bottom-20">It's important to mix all the ingredients together well before you bake.</li>
 
-        <li value="6" id="TESTed">the NEW PROduct has been THORoughly TESTed be<strong>fore</strong> <strong>be</strong>ing reLEASed.</li>
+        <li value="6" id="TESTed">the NEW PRODuct has been THORoughly TESTed be<strong>fore</strong> <strong>be</strong>ing reLEASed.</li>
         <li className="list-none margin-bottom-20">The new product has been tested thoroughly. Then, it was released for sale.</li>
 
         <li value="7" id="MODern">the CIty's SKYline is THORoughly MODern.</li>

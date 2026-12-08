@@ -97,7 +97,7 @@ export default function When(): React.JSX.Element {
           <li className="list-none">You <span className="pill-teal">don't have</span> to <span className="pill-teal">pay</span> me back right now. <span className="pill-teal">Do</span> it whenever you <span className="pill-teal">feel</span> ready.</li>
           <li className="margin-bottom-20 list-none">Use it by itself.</li>
 
-          <li>wheNEVer <span className="pill-teal">WILL</span> they <span className="pill-teal">FINish</span> this conSTRUCTion WORK?</li>
+          <li>wheNEVer <span className="pill-teal">will</span> they <span className="pill-teal">FINish</span> this conSTRUCTion WORK?</li>
           <li className="list-none"><span className="pill-teal">Will</span> they ever <span className="pill-teal">finish</span> the construction work?</li>
           <li className="list-none">It is used in questions.</li>
 

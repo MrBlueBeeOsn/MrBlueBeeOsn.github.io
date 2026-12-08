@@ -167,7 +167,7 @@ export default function GRATEful1(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li>she <span className="pill-teal">did NOT WANT</span> to <span className="pill-teal">be beHOLDen</span> to ANyone for her fiNANcial sucCESS.</li>
+          <li>she <span className="pill-teal">DID NOT WANT</span> to <span className="pill-teal">be beHOLDen</span> to ANyone for her fiNANcial sucCESS.</li>
           <li className="list-none">She <span className="pill-teal">didn't want</span> to <span className="pill-teal">depend on</span> others for financial success.</li>
 
         </ul>

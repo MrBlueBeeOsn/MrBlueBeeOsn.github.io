@@ -117,7 +117,7 @@ export default function POSitively2(): React.JSX.Element {
         <li value="4" id="afFECTS">EXercise POSitively afFECTS both PHYSical and MENtal HEALTH.</li>
         <li className="list-none margin-bottom-20">Doing exercise in a positive way can improve both your physical and mental health.</li>
 
-        <li value="5" id="reSPONDed">the CUStomers POSitively reSPONDed to the NEW PROduct.</li>
+        <li value="5" id="reSPONDed">the CUStomers POSitively reSPONDed to the NEW PRODuct.</li>
         <li className="list-none margin-bottom-20">The customers reacted positively to the new product.</li>
 
         <li value="6" id="CHANGED">the NEW MANagement POSitively CHANGED the COMpany's CULture.</li>

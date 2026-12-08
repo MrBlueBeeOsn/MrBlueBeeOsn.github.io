@@ -92,16 +92,16 @@ export default function atTRACtive1(): React.JSX.Element {
 
         <ul className="list-square">
 
-          <li id="NOUN">the Eiffel TOWer <span className="pill-teal">is</span> a MAjor TOUrist atTRACtion in PARis.</li>
+          <li id="NOUN">the Eiffel TOWer <span className="pill-teal">is</span> a MAjor TOURist atTRACtion in PARis.</li>
           <li className="margin-bottom-20 list-none">The Eiffel Tower <span className="pill-teal">is</span> a popular tourist destination in Paris.</li>
 
-          <li>the PHYSical atTRACtiveness of the PROduct deSIGN <span className="pill-teal">HELPED inCREASE</span> SALES.</li>
+          <li>the PHYSical atTRACtiveness of the PRODuct deSIGN <span className="pill-teal">HELPED inCREASE</span> SALES.</li>
           <li className="margin-bottom-20 list-none">The design of the product <span className="pill-teal">made</span> it more attractive to customers, which <span className="pill-teal">helped</span> sales.</li>
 
           <li id="VERB">BRIGHT COLors OFten <span className="pill-teal">atTRACT</span> BUTterflies to the GARden.</li>
           <li className="margin-bottom-20 list-none">Bright colors <span className="pill-teal">attract</span> butterflies to your garden.</li>
 
-          <li id="ADverb">the TAble <span className="pill-teal">was</span> atTRACtively <span className="pill-teal">DEcorated</span> with FLOWers and CANdles.</li>
+          <li id="ADverb">the TAble <span className="pill-teal">was</span> atTRACtively <span className="pill-teal">DECorated</span> with FLOWers and CANdles.</li>
           <li className="list-none">The table <span className="pill-teal">was</span> beautifully <span className="pill-teal">decorated</span> with flowers and candles.</li>
 
         </ul>

@@ -869,7 +869,7 @@ export default function LegoAssembly1(): React.JSX.Element {
 					<li className="margin-bottom-20 list-none">Bản chất gốc chứa năng lượng của "did reVIEW"</li>
 			
 					<li>Phủ định (Tách lộ [non-MOdal auXILiary VERB] và bổ sung NOT):</li>
-					<li className="margin-bottom-20 list-none">i did NOT reVIEW the LOGS.</li>
+					<li className="margin-bottom-20 list-none">i DID NOT reVIEW the LOGS.</li>
 			
 					<li>Nghi vấn (Tách lộ và nhấc [non-MOdal auXILiary VERB] lên đầu):</li>
 					<li className="list-none">did i reVIEW the LOGS??</li>

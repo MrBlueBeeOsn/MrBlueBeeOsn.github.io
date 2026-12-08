@@ -103,7 +103,7 @@ export default function BAsically2(): React.JSX.Element {
 
       <ol className="margin-top-30 padding-left-30">
 
-        <li value="1" id="the-SAME">these TWO PROducts are BAsically the SAME.</li>
+        <li value="1" id="the-SAME">these TWO PRODucts are BAsically the SAME.</li>
         <li className="list-none margin-bottom-20">These two products are essentially the same.</li>
 
         <li value="2" id="imPOSsible">it's BAsically imPOSsible to FInish this TASK in ONE DAY.</li>

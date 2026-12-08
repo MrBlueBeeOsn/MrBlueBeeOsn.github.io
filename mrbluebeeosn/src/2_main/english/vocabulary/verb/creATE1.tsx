@@ -446,7 +446,7 @@ export default function creATE1(): React.JSX.Element {
       
         <ul className="list-square">
       
-          <li><strong>ever</strong>y PROduct deSIGN dePARTment <span className="pill-teal">reQUIres</span> a creAtive TEAM.</li>
+          <li><strong>ever</strong>y PRODuct deSIGN dePARTment <span className="pill-teal">reQUIres</span> a creAtive TEAM.</li>
           <li className="margin-bottom-20 list-none">Every company that <span className="pill-teal">designs</span> products for a living <span className="pill-teal">needs</span> a creative team.</li>
       
           <li className="list-none margin-bottom-10">External block: [a creative team] - [Noun Phrase as a Complement] of [Transitive Verb] in the [3rd Singular Present Form] "reQUIres" in the [Main Clause].</li>
@@ -535,12 +535,12 @@ export default function creATE1(): React.JSX.Element {
       
         <ul className="list-square">
       
-          <li>the COMpany <span className="pill-teal">AIMS</span> to <span className="pill-teal">creATE</span> INnovative PROducts for conSUmers.</li>
+          <li>the COMpany <span className="pill-teal">AIMS</span> to <span className="pill-teal">creATE</span> INnovative PRODucts for conSUmers.</li>
           <li className="margin-bottom-20 list-none">The company's goal <span className="pill-teal">is</span> to <span className="pill-teal">create</span> new and innovative products for consumers.</li>
       
           <li className="list-none margin-bottom-10">External block: [to create innovative products for consumers] - [Non-finite Clause as a Catenaive Complement] of [catenaive verb] in the [3rd Singular Present Form] "AIMS" in the [Main Clause]. Essentially, it is a [To-infinitive Clause] composed of the [Infinitive Marker] "to" combined with the [Verb Phrase] "creATE ...", with an additional extended data segment appended afterward.</li>
           
-          <li className="list-none margin-bottom-10">Inner block: [innovative products for consumers] - [Noun Phrase as a Complement] of [Transitive Verb] in the [Plain Form] "creATE." The phrase "for conSUmers" inside is a [Preposition Phrase as a Post-modifier] of [Noun as Head] "PROducts."</li>
+          <li className="list-none margin-bottom-10">Inner block: [innovative products for consumers] - [Noun Phrase as a Complement] of [Transitive Verb] in the [Plain Form] "creATE." The phrase "for conSUmers" inside is a [Preposition Phrase as a Post-modifier] of [Noun as Head] "PRODucts."</li>
       
         </ul>
       
@@ -685,7 +685,7 @@ export default function creATE1(): React.JSX.Element {
       
         <ul className="list-square">
       
-          <li>to <span className="pill-teal">creATE</span> HIGH-QUAlity PROducts, the TEAM <span className="pill-teal">upGRAded</span> their maCHINES.</li>
+          <li>to <span className="pill-teal">creATE</span> HIGH-QUAlity PRODucts, the TEAM <span className="pill-teal">upGRAded</span> their maCHINES.</li>
           <li className="margin-bottom-20 list-none">To <span className="pill-teal">make</span> better products, the team <span className="pill-teal">improved</span> their machines.</li>
       
           <li className="list-none margin-bottom-10">External block: [To create high-quality products] - [Non-finite Clause as an Adjunct] of [Transitive Verb] in the [Preterite Form] "upgraded" within the [Main Clause] -serves as a purpose-oriented contextual block, providing context for the entire sequence that follows. Essentially, it is a [To-infinitive Clause] formed by the [Infinitive Marker] "to" combined with the [Verb Phrase] "create ...". The entire structure is moved to the beginning of the sentence as a separate unit and separated by a comma.</li>
@@ -1080,7 +1080,7 @@ export default function creATE1(): React.JSX.Element {
       
         <ul className="list-square">
       
-          <li>the COMpany <span className="pill-teal">BOOSted</span> VALue by <span className="pill-teal">creAting</span> uNIQUE PROducts.</li>
+          <li>the COMpany <span className="pill-teal">BOOSted</span> VALue by <span className="pill-teal">creAting</span> uNIQUE PRODucts.</li>
           <li className="margin-bottom-20 list-none">The company <span className="pill-teal">increased</span> its value by <span className="pill-teal">creating</span> products that <span className="pill-teal">were</span> unlike any others.</li>
 
           <li className="list-none margin-bottom-10">External block: [value] - [Noun Phrase as a Complement] of [Transitive Verb] in the [Preterite Form] "BOOSted" in the [Main Clause].</li>
@@ -1094,7 +1094,7 @@ export default function creATE1(): React.JSX.Element {
       
         <ul className="list-square">
       
-          <li>the COMpany <span className="pill-teal">BOOSted</span> VALue be<strong>cause</strong> the deVElopers <span className="pill-teal">creAted</span> uNIQUE PROducts.</li>
+          <li>the COMpany <span className="pill-teal">BOOSted</span> VALue be<strong>cause</strong> the deVElopers <span className="pill-teal">creAted</span> uNIQUE PRODucts.</li>
           <li className="margin-bottom-20 list-none">The company's products <span className="pill-teal">were</span> special and valuable because they <span className="pill-teal">were created</span> by talented developers.</li>
 
           <li className="list-none margin-bottom-10">External block: [value] - [Noun Phrase as a Complement] of [Transitive Verb] in the [Preterite Form] "BOOSted" in the [Main Clause].</li>

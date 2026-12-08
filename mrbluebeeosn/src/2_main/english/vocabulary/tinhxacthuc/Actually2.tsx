@@ -118,7 +118,7 @@ export default function ACtually2(): React.JSX.Element {
 				<li value="5" id="a-LONG-WALK">it's ACtually a LONG WALK to the STORE.</li>
 				<li className="list-none margin-bottom-20">The store is far away.</li>
 
-				<li value="6" id="MEAN">i did NOT ACtually MEAN to HURT your FEELings.</li>
+				<li value="6" id="MEAN">i DID NOT ACtually MEAN to HURT your FEELings.</li>
 				<li className="list-none margin-bottom-20">I'm sorry; I didn't mean to hurt your feelings.</li>
 
 				<li value="7" id="SIMple">it's ACtually SIMple to DO.</li>
