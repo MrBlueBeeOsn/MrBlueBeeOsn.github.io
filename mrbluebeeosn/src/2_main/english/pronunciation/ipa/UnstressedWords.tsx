@@ -201,16 +201,16 @@ export default function UnstressedWords(): React.JSX.Element {
 					</p>
 
 					<p className="example-sentence">
-						<span className="pill s"><strong>ta</strong>kiNG OFF</span> &nbsp;<span className="pill p"><strong>giv</strong>eN UP</span> &nbsp;<span className="pill v"><strong>wo</strong>keN UP</span>
+						<span className="pill s"><strong>TA</strong>king OFF</span> &nbsp;<span className="pill p"><strong>GIV</strong>en UP</span> &nbsp;<span className="pill v"><strong>WO</strong>ken UP</span>
 				 </p>
 				
 				
 					<p className="example-sentence">
-							<span className="pill s"><strong>bro</strong>keN DOWN</span> &nbsp;<span className="pill p"><strong>fig</strong>urED OUT</span> &nbsp;<span className="pill v"><strong>car</strong>riED ON</span>
+							<span className="pill s"><strong>BRO</strong>ken DOWN</span> &nbsp;<span className="pill p"><strong>FIG</strong>ured OUT</span> &nbsp;<span className="pill v"><strong>CAR</strong>ried ON</span>
 					</p>
 
 					<p className="example-sentence">
-							<span className="pill s"><strong>set</strong>tlED IN</span> &nbsp;<span className="pill p"><strong>hur</strong>riED IN</span> &nbsp;<span className="pill v"><strong>hap</strong>penED ON</span>
+							<span className="pill s"><strong>SET</strong>tled IN</span> &nbsp;<span className="pill p"><strong>HUR</strong>ried IN</span> &nbsp;<span className="pill v"><strong>HAP</strong>pened ON</span>
 					</p>
 
 					<p className="example-sentence">
