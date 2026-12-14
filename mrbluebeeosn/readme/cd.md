@@ -43,9 +43,9 @@ npm run install
 ---------
 
 Bash
-cd /D/Github/Black/MrBlackBeeOsn.github.io/mrblackbeeosn
-cd /D/Github/Blue/MrBlueBeeOsn.github.io/mrbluebeeosn
-cd /D/Github/Green/MrGreenBeeOsn.github.io/mrgreenbeeosn
+cd /d/GitHub/Blue/MrBlueBeeOsn.github.io/mrbluebeeosn
+cd /d/GitHub/Green/MrGreenBeeOsn.github.io/mrgreenbeeosn
+cd /d/GitHub/Plum/MrPlumBeeOsn.github.io/mrplumbeeosn
 
 ---------
 

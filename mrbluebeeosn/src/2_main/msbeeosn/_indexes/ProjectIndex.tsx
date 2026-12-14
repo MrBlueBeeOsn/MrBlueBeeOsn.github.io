@@ -39,7 +39,7 @@ export default function ProjectIndex(): React.JSX.Element {
 
           <li><span className="month"></span>🚀 What is <Link to="/bookkeeping/what-is-bookkeeping?">bookkeeping</Link>?</li>
 
-          <li><span className="month"></span>🚀 What is <Link to="https://mrblackbeeosn.github.io/#/programming/what-is-programming">programming <sup><ExternalLink /></sup></Link>?</li>
+          <li><span className="month"></span>🚀 What is <Link to="https://mrplumbeeosn.github.io/#/programming/what-is-programming">programming <sup><ExternalLink /></sup></Link>?</li>
         
           
         </ul>
