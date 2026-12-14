@@ -30,7 +30,7 @@ export default function EVAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"did"
 			],
 			correctAnswer: 1,
-			explanation: "This sentence uses the 📏 Present Perfect tense (have + V3/ed) to describe an experience that has never happened up to the present."
+			explanation: "This sentence uses the Present Perfect tense (have + V3/ed) to describe an experience that has never happened up to the present."
 		},
 		{
 			id: 2,
@@ -42,7 +42,7 @@ export default function EVAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"were"
 			],
 			correctAnswer: 2,
-			explanation: "To ask a question about a completed action in the past (yesterday), we use the auxiliary verb \"did\" of the ⏳ Simple Past tense."
+			explanation: "To ask a question about a completed action in the past (yesterday), we use the auxiliary verb \"did\" of the Simple Past tense."
 		},
 		{
 			id: 3,
@@ -78,7 +78,7 @@ export default function EVAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"have"
 			],
 			correctAnswer: 0,
-			explanation: "This asks about an action occurring before a specific time in the past (last summer), so we use the 📏 Past Perfect tense (had + V3/ed)."
+			explanation: "This asks about an action occurring before a specific time in the past (last summer), so we use the Past Perfect tense (had + V3/ed)."
 		},
 		{
 			id: 6,
@@ -102,7 +102,7 @@ export default function EVAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"has"
 			],
 			correctAnswer: 1,
-			explanation: "This is a passive voice sentence in the ⏳ Simple Past tense (be + V3/ed). Because of \"yesterday\" and the singular subject \"cake,\" we use \"was.\""
+			explanation: "This is a passive voice sentence in the Simple Past tense (be + V3/ed). Because of \"yesterday\" and the singular subject \"cake,\" we use \"was.\""
 		},
 		{
 			id: 8,

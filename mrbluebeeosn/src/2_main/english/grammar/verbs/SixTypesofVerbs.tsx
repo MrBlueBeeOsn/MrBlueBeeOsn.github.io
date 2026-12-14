@@ -45,7 +45,7 @@ export default function SixTypesofVerbs(): React.JSX.Element {
 
 				<p className="text-center margin-bottom-50">(“I/you/I” vs. “he/she/it”)</p>
 
-				<p>WORK (base form – BARE infinitive): Used with "I," "you," "we," and "they" in the ⏳ Present Simple Tense, or after "do," "does," "did," "can," "will," "must," etc.</p>
+				<p>WORK (base form – BARE infinitive): Used with "I," "you," "we," and "they" in the Present Simple Tense, or after "do," "does," "did," "can," "will," "must," etc.</p>
 
 				<p className="text-indent-whole">For example:</p>
 
@@ -105,19 +105,19 @@ export default function SixTypesofVerbs(): React.JSX.Element {
 
 						<li>YESterday i WORKED until MIDnight.</li>
 						<li className="list-none">Yesterday I was working late, past midnight.</li>
-						<li className="margin-bottom-20 list-none">⏳ Action Time in the Simple Past. The action extended until a specific point in the past (MIDnight) and is associated with the clear time marker YESterday.</li>
+						<li className="margin-bottom-20 list-none">Action Time in the Simple Past. The action extended until a specific point in the past (MIDnight) and is associated with the clear time marker YESterday.</li>
 
 						<li>we ATE SUshi LAST NIGHT.</li>
 						<li className="list-none">Last night, we had sushi.</li>
-						<li className="margin-bottom-20 list-none">⏳ Action Time in the Simple Past. The irregular verb "EAT" changes to "ATE," combined with the past time expression "LAST NIGHT."</li>
+						<li className="margin-bottom-20 list-none">Action Time in the Simple Past. The irregular verb "EAT" changes to "ATE," combined with the past time expression "LAST NIGHT."</li>
 
 						<li>she WENT to jaPAN TWO YEARS aGO.</li>
 						<li className="list-none">She traveled to Japan two years ago.</li>
-						<li className="margin-bottom-20 list-none">⏳ Action Time in the Simple Past. The irregular verb "go" is conjugated as "WENT," combined with the phrase "TWO YEARS AGO" (two years ago) to indicate a point in time that has passed in the past.</li>
+						<li className="margin-bottom-20 list-none">Action Time in the Simple Past. The irregular verb "go" is conjugated as "WENT," combined with the phrase "TWO YEARS AGO" (two years ago) to indicate a point in time that has passed in the past.</li>
 
 					</ul>
 
-				<p className="margin-top-20">Have/Has/had WORKED (past participle in 📏 the time frame of the action in the Present Perfect) - Used to describe experiences or results that extend to the present (Present Perfect) or to a point in the past (Past Perfect).</p>
+				<p className="margin-top-20">Have/Has/had WORKED (past participle in  the time frame of the action in the Present Perfect) - Used to describe experiences or results that extend to the present (Present Perfect) or to a point in the past (Past Perfect).</p>
 
 					<p className="text-indent-whole">For example:</p>
 
@@ -125,15 +125,15 @@ export default function SixTypesofVerbs(): React.JSX.Element {
 
 						<li>i have WORKED HERE for 5 YEARS.</li>
 						<li className="list-none">I have worked in this place for five years.</li>
-						<li className="margin-bottom-20 list-none">📏 The Present Perfect Tense. This structure is used to describe an action that began in the past and is still ongoing in the present (as of now, I am still working here).</li>
+						<li className="margin-bottom-20 list-none">The Present Perfect Tense. This structure is used to describe an action that began in the past and is still ongoing in the present (as of now, I am still working here).</li>
 
 						<li>she has NEVer EAten DURian.</li>
 						<li className="list-none">She has never tried durian before.</li>
-						<li className="margin-bottom-20 list-none">📏 The Present Perfect Tense. The adverb "never" is often used to describe experiences up to the present time.</li>
+						<li className="margin-bottom-20 list-none">The Present Perfect Tense. The adverb "never" is often used to describe experiences up to the present time.</li>
 
 						<li>by 5 p.M., we had FINished all the TASKS.</li>
 						<li className="list-none">By 5 p.m., we had completed all the tasks we needed to do.</li>
-						<li className="margin-bottom-20 list-none">📏 The Past Perfect Tense. Used to describe an action that was completed before a specific point in the past (before 5 p.m. that day).</li>
+						<li className="margin-bottom-20 list-none">The Past Perfect Tense. Used to describe an action that was completed before a specific point in the past (before 5 p.m. that day).</li>
 
 					</ul>
 
@@ -161,11 +161,11 @@ export default function SixTypesofVerbs(): React.JSX.Element {
 
 						<li>they were PLAYing GAMES when i CALLED.</li>
 						<li className="list-none">They were just messing around when I got on the phone.</li>
-						<li className="margin-bottom-20 list-none">Use ⏱️ the Past Continuous Tense (were PLAYing) to indicate an action that was in progress in the past when another action interrupted it (expressed in ⏳ the Simple Past Tense—CALLED).</li>
+						<li className="margin-bottom-20 list-none">Use ⏱️ the Past Continuous Tense (were PLAYing) to indicate an action that was in progress in the past when another action interrupted it (expressed in  the Simple Past Tense—CALLED).</li>
 
 						<li>i enJOY WORKing with MUsic ON.</li>
 						<li className="list-none">Working with music is enjoyable.</li>
-						<li className="margin-bottom-20 list-none">Use ⏳ the Present Simple tense (enJOY) and the verb form "WORKing" following the action "enjoy," combined with the phrase indicating a state, "with Music ON" (with the music on).</li>
+						<li className="margin-bottom-20 list-none">Use  the Present Simple tense (enJOY) and the verb form "WORKing" following the action "enjoy," combined with the phrase indicating a state, "with Music ON" (with the music on).</li>
 
 					</ul>
 
@@ -177,15 +177,15 @@ export default function SixTypesofVerbs(): React.JSX.Element {
 
 						<li>i WANT to WORK aBROAD NEXT YEAR.</li>
 						<li className="list-none">I want to work in many different jobs next year.</li>
-						<li className="margin-bottom-20 list-none">⏳ Action Time in the Simple Present Tense. The "WANT to do SOMEthing" structure is used to express a current desire regarding future plans (NEXT YEAR).</li>
+						<li className="margin-bottom-20 list-none">Action Time in the Simple Present Tense. The "WANT to do SOMEthing" structure is used to express a current desire regarding future plans (NEXT YEAR).</li>
 
 						<li>she deCIded to STUDy ENGlish SERiously.</li>
 						<li className="list-none">She decided to start studying English seriously.</li>
-						<li className="margin-bottom-20 list-none">⏳ Action Time in the Simple Past. The structure "decided to do SOMETHING" is used to express a decision that was made and carried out in the past.</li>
+						<li className="margin-bottom-20 list-none">Action Time in the Simple Past. The structure "decided to do SOMETHING" is used to express a decision that was made and carried out in the past.</li>
 
 						<li>it’s NICE to EAT HEALthy FOOD.</li>
 						<li className="list-none">Eating healthy food is a good thing.</li>
-						<li className="list-none">⏳ Action Time in the Simple Present Tense. The structure "it is + adjective + to do SOMETHING" is used to express an opinion or feeling about a particular action.</li>
+						<li className="list-none">Action Time in the Simple Present Tense. The structure "it is + adjective + to do SOMETHING" is used to express an opinion or feeling about a particular action.</li>
 
 					</ul>
 
@@ -216,15 +216,15 @@ export default function SixTypesofVerbs(): React.JSX.Element {
 
 					<li><strong>ever</strong>y day i WORK HARD, but RIGHT NOW i am WORKing Even HARDer!</li>
 					<li className="list-none">I put in a lot of work every day, but right now it's even harder.</li>
-					<li className="margin-bottom-20 list-none">The first sentence uses ⏳ the Present Simple Tense (daily routine), while the second sentence uses ⏱️ the Present Continuous Tense (an action taking place at the moment of speaking).</li>
+					<li className="margin-bottom-20 list-none">The first sentence uses  the Present Simple Tense (daily routine), while the second sentence uses ⏱️ the Present Continuous Tense (an action taking place at the moment of speaking).</li>
 			
 					<li>she WORKS in jaPAN, but i WORKED in vietNAM LAST YEAR.</li>
 					<li className="list-none">She works in Japan, but last year I worked in Vietnam.</li>
-					<li className="margin-bottom-20 list-none">The first clause uses ⏳ the Present Simple Tense (facts/habits in the present), while the second clause uses ⏳ the Past Simple Tense (actions that occurred and were completed in the past, with the specific time reference being LAST YEAR).</li>
+					<li className="margin-bottom-20 list-none">The first clause uses  the Present Simple Tense (facts/habits in the present), while the second clause uses  the Past Simple Tense (actions that occurred and were completed in the past, with the specific time reference being LAST YEAR).</li>
 			
 					<li>i have WORKED from HOME for 3 YEARS, and i WANT to WORK like this forEVer.</li>
 					<li className="list-none">I have worked from home for three years, and I want to continue working from home indefinitely.</li>
-					<li className="margin-bottom-20 list-none">The first clause uses 📏 the Present Perfect Tense with "for 3 YEARS" (an action that began in the past and continues to the present), while the second clause uses ⏳ the Simple Present Tense (to express a current desire or preference).</li>
+					<li className="margin-bottom-20 list-none">The first clause uses  the Present Perfect Tense with "for 3 YEARS" (an action that began in the past and continues to the present), while the second clause uses  the Simple Present Tense (to express a current desire or preference).</li>
 			
 				</ul>
 

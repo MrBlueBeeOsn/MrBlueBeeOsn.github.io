@@ -30,7 +30,7 @@ export default function EVPrimaryAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"did"
 			],
 			correctAnswer: 1,
-			explanation: "This sentence uses the 📏 Present Perfect tense with the structure S + have/has + V3/ed. With the subject \"she,\" we use \"has.\""
+			explanation: "This sentence uses the Present Perfect tense with the structure S + have/has + V3/ed. With the subject \"she,\" we use \"has.\""
 		},
 		{
 			id: 2,
@@ -42,7 +42,7 @@ export default function EVPrimaryAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"were"
 			],
 			correctAnswer: 2,
-			explanation: "A question in the ⏳ Simple Past tense uses the auxiliary \"did\" before the subject, while the main verb \"study\" remains in its base form."
+			explanation: "A question in the Simple Past tense uses the auxiliary \"did\" before the subject, while the main verb \"study\" remains in its base form."
 		},
 		{
 			id: 3,
@@ -66,7 +66,7 @@ export default function EVPrimaryAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"did"
 			],
 			correctAnswer: 2,
-			explanation: "This is a ⏳ Simple Present question with the action verb \"insist.\" The singular subject \"he\" requires the auxiliary \"does.\""
+			explanation: "This is a Simple Present question with the action verb \"insist.\" The singular subject \"he\" requires the auxiliary \"does.\""
 		},
 		{
 			id: 5,
@@ -78,7 +78,7 @@ export default function EVPrimaryAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"did"
 			],
 			correctAnswer: 2,
-			explanation: "The 📏 Present Perfect tense is used to describe an action continuing up to the present. Structure: S (we) + have + V3 (had)."
+			explanation: "The Present Perfect tense is used to describe an action continuing up to the present. Structure: S (we) + have + V3 (had)."
 		},
 		{
 			id: 6,
@@ -90,7 +90,7 @@ export default function EVPrimaryAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"was"
 			],
 			correctAnswer: 1,
-			explanation: "The time marker \"last year\" indicates the ⏳ Simple Past tense. We use the auxiliary \"did\" to form a question with the action verb \"provide.\""
+			explanation: "The time marker \"last year\" indicates the Simple Past tense. We use the auxiliary \"did\" to form a question with the action verb \"provide.\""
 		},
 		{
 			id: 7,
@@ -114,7 +114,7 @@ export default function EVPrimaryAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"have"
 			],
 			correctAnswer: 2,
-			explanation: "A negative sentence in the ⏳ Simple Present tense with the plural subject \"they\" uses the auxiliary \"do\" + not."
+			explanation: "A negative sentence in the Simple Present tense with the plural subject \"they\" uses the auxiliary \"do\" + not."
 		},
 		{
 			id: 9,
@@ -126,7 +126,7 @@ export default function EVPrimaryAuxiliaryVerbsQuiz(): React.JSX.Element {
 				"did"
 			],
 			correctAnswer: 1,
-			explanation: "This is the 📏 Present Perfect Passive voice: S + have/has + been + V3/ed. \"Documents\" is plural, so it takes \"have.\""
+			explanation: "This is the Present Perfect Passive voice: S + have/has + been + V3/ed. \"Documents\" is plural, so it takes \"have.\""
 		},
 		{
 			id: 10,

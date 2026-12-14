@@ -52,6 +52,12 @@ export default function GrammarIndex(): React.JSX.Element {
                 <Link to="/grammar/phrasal-verb-forms-01-10">Phrasal Verb Forms 01-10</Link>
               </div>
             </li>
+
+            <li>
+              <div className="li-content">
+                <Link to="/grammar/phrasal-verb-forms-11-20">Phrasal Verb Forms 11-20</Link>
+              </div>
+            </li>
             
           </ul>
 
@@ -84,6 +90,34 @@ export default function GrammarIndex(): React.JSX.Element {
                 <Link to="/grammar/verb-forms-21-30">Verb Forms 21-30</Link>
               </div>
             </li>
+            
+          </ul>
+
+        </details>
+
+        {/* =============================
+              Phrasal Verbs Quiz
+        ============================= */}
+
+        <details className="sub-box-fix-2">
+      
+          <summary id="phrasal-verbs-quiz"><mark className="highlight-secondary-padding-2-4">Phrasal Verbs Quiz</mark></summary>
+
+          <ul className="list-border1">
+
+            <li>
+              <div className="li-content">
+                <Link to="/grammar/phrasal-Verbs-quiz">Phrasal Verbs Quiz</Link>
+              </div>
+            </li>
+
+            <li>
+              <div className="li-content">
+                <Link to="/grammar/ev-phrasal-verbs-quiz">Phrasal Verbs Quiz (EV)</Link>
+              </div>
+            </li>
+
+            
             
           </ul>
 
@@ -368,33 +402,7 @@ export default function GrammarIndex(): React.JSX.Element {
 
         </details>
 
-        {/* =============================
-              TOEIC Quiz
-        ============================= */}
-
-        <details className="sub-box-fix-2">
-      
-          <summary id="phrasal-verbs-quiz"><mark className="highlight-secondary-padding-2-4">Phrasal Verbs Quiz</mark></summary>
-
-          <ul className="list-border1">
-
-            <li>
-              <div className="li-content">
-                <Link to="/grammar/phrasal-Verbs-quiz">PhrasalVerbsQuiz</Link>
-              </div>
-            </li>
-
-            <li>
-              <div className="li-content">
-                <Link to="/grammar/ev-phrasal-verbs-quiz">Phrasal Verbs Quiz (EV)</Link>
-              </div>
-            </li>
-
-            
-            
-          </ul>
-
-        </details>
+        
 
         {/* =============================
           Gerunds andInfinitives Quiz

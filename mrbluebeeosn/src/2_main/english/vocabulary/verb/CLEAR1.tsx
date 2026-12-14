@@ -366,9 +366,9 @@ export default function CLEAR1(): React.JSX.Element {
       
           <li>should CLEAR → [Modal Auxiliary Verb] should + [Plain Form] to CLEAR</li>
           
-          <li>CLEARED → [Preterite Form] → ⏳ Action Time in the Simple Past. (A single unit that combines both.)</li>
+          <li>CLEARED → [Preterite Form] → Action Time in the Simple Past. (A single unit that combines both.)</li>
 
-          <li>CLEARS → [3rd Singular Present Form] →⏳ Action Time in the Simple Present. (A unit that combines both.)</li>
+          <li>CLEARS → [3rd Singular Present Form] →Action Time in the Simple Present. (A unit that combines both.)</li>
 
           <li>is/am/is → [3rd Singular Present Form of "Be"] or [Primary Predicator].</li>
       

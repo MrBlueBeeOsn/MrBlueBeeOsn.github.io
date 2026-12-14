@@ -126,8 +126,9 @@ const Posts = lazy(() => import('@/data/Posts'));
 	const PrepositionsAndTo = lazy(() => import('@/2_main/english/grammar/ModernGrammar/Prepositions&To'));
 
 
-	// Verb Forms
+	// Phrasal Verb Forms
 	const PhrasalVerbForms0110 = lazy(() => import('@/2_main/english/grammar/quiz/phrasalverbsforms/PhrasalVerbForms0110'));
+	const PhrasalVerbForms1120 = lazy(() => import('@/2_main/english/grammar/quiz/phrasalverbsforms/PhrasalVerbForms1120'));
 
 	// Verb Forms
 	const VerbForms0110 = lazy(() => import('@/2_main/english/grammar/quiz/forms/VerbForms0110'));
@@ -763,6 +764,7 @@ export default function AppRoutes(): React.JSX.Element {
 
 					{/* Phrasal Verb Forms */}
 					<Route path="/grammar/phrasal-verb-forms-01-10" element={<PhrasalVerbForms0110 />} />
+					<Route path="/grammar/phrasal-verb-forms-11-20" element={<PhrasalVerbForms1120 />} />
 					
 					{/* Verb Forms */}
 					<Route path="/grammar/verb-forms-01-10" element={<VerbForms0110 />} />

@@ -90,7 +90,7 @@ export default function EVGrammarQuiz2(): React.JSX.Element {
 				"spoke"
 			],
 			correctAnswer: 2,
-			explanation: "This is the Passive Voice in the ⏳ Present Simple tense. \"English\" receives the action, and speaking English is a general fact. Structure: S + am/is/are + V3/ed."
+			explanation: "This is the Passive Voice in the Present Simple tense. \"English\" receives the action, and speaking English is a general fact. Structure: S + am/is/are + V3/ed."
 		},
 		{
 			id: 7,

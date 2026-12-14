@@ -102,7 +102,7 @@ export default function EVGrammarQuiz(): React.JSX.Element {
 				"escape"
 			],
 			correctAnswer: 2,
-			explanation: "The thieves' escape happened before the police arrived in the past. To describe an action completed before another past action, we use the 📏 Past Perfect tense (had + V3/ed)."
+			explanation: "The thieves' escape happened before the police arrived in the past. To describe an action completed before another past action, we use the Past Perfect tense (had + V3/ed)."
 		},
 		{
 			id: 8,

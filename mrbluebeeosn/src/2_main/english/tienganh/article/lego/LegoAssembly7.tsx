@@ -52,7 +52,7 @@ export default function LegoAssembly7(): React.JSX.Element {
 
 			<p>Bạn có đang học ngữ pháp tiếng Anh như một tấm bản đồ phức tạp?</p>
 
-			<p>Bạn đã bao giờ cảm thấy choáng ngợp trước hàng chục "thì" trong tiếng Anh: ⏳ Thời Gian Hành Động ở Hiện Tại Đơn, ⏱️ Thời Điểm Hành Động ở Quá Khứ Tiếp Diễn, 🏃‍♂️ Khoảng Thời Gian Hành Động ở Tương Lai Hoàn Thành Tiếp Diễn...?</p>
+			<p>Bạn đã bao giờ cảm thấy choáng ngợp trước hàng chục "thì" trong tiếng Anh: Thời Gian Hành Động ở Hiện Tại Đơn, ⏱️ Thời Điểm Hành Động ở Quá Khứ Tiếp Diễn, 🏃‍♂️ Khoảng Thời Gian Hành Động ở Tương Lai Hoàn Thành Tiếp Diễn...?</p>
 
 			<p>Bạn học đi học lại nhưng vẫn lúng túng khi phải nói một câu đơn giản?</p>
 
@@ -226,7 +226,7 @@ export default function LegoAssembly7(): React.JSX.Element {
 				</ul>
 					
 			
-			<p className="margin-top-20"><strong>has</strong>/<strong>have</strong>: đã / rồi (📏 Khoảng Thời Gian Hành Động ở Hiện Tại Hoàn Thành) - <strong>Head</strong></p>
+			<p className="margin-top-20"><strong>has</strong>/<strong>have</strong>: đã / rồi (Khoảng Thời Gian Hành Động ở Hiện Tại Hoàn Thành) - <strong>Head</strong></p>
 			
 				<ul className="list-square">
 			
@@ -249,11 +249,11 @@ export default function LegoAssembly7(): React.JSX.Element {
 			
 				<ul className="list-square">
 			
-					<li>buys = does + buy (⏳ Thời Gian Hành Động ở Hiện Tại Đơn)</li>
+					<li>buys = does + buy (Thời Gian Hành Động ở Hiện Tại Đơn)</li>
 			
-					<li>knows = does + know (⏳ Thời Gian Hành Động ở Hiện Tại Đơn)</li>
+					<li>knows = does + know (Thời Gian Hành Động ở Hiện Tại Đơn)</li>
 			
-					<li>developed = did + develop (⏳ Thời Gian Hành Động ở Quá Khứ Đơn)</li>
+					<li>developed = did + develop (Thời Gian Hành Động ở Quá Khứ Đơn)</li>
 			
 				</ul>
 

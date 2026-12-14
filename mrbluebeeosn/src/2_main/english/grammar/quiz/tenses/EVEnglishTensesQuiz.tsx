@@ -30,7 +30,7 @@ export default function EVEnglishTensesQuiz(): React.JSX.Element {
 				"has gone"
 			],
 			correctAnswer: 1,
-			explanation: "This is a repeated action (habit) indicated by the frequency phrase \"three times a week\". We use the ⏳ Simple Present tense."
+			explanation: "This is a repeated action (habit) indicated by the frequency phrase \"three times a week\". We use the Simple Present tense."
 		},
 		{
 			id: 2,
@@ -54,7 +54,7 @@ export default function EVEnglishTensesQuiz(): React.JSX.Element {
 				"will have left"
 			],
 			correctAnswer: 3,
-			explanation: "The action of the plane leaving will be completed before a specific time or another action in the future (when we arrive). We use the 📏 Future Perfect tense."
+			explanation: "The action of the plane leaving will be completed before a specific time or another action in the future (when we arrive). We use the Future Perfect tense."
 		},
 		{
 			id: 4,
@@ -66,7 +66,7 @@ export default function EVEnglishTensesQuiz(): React.JSX.Element {
 				"have lived"
 			],
 			correctAnswer: 3,
-			explanation: "The action started in the past (2010) and continues into the present (indicated by \"since\"). We use the 📏 Present Perfect tense."
+			explanation: "The action started in the past (2010) and continues into the present (indicated by \"since\"). We use the Present Perfect tense."
 		},
 		{
 			id: 5,
@@ -90,7 +90,7 @@ export default function EVEnglishTensesQuiz(): React.JSX.Element {
 				"was doing"
 			],
 			correctAnswer: 2,
-			explanation: "Finishing homework happened and was completed before another past action (going to bed). We use the 📏 Past Perfect tense for the earlier action."
+			explanation: "Finishing homework happened and was completed before another past action (going to bed). We use the Past Perfect tense for the earlier action."
 		},
 		{
 			id: 7,
@@ -114,7 +114,7 @@ export default function EVEnglishTensesQuiz(): React.JSX.Element {
 				"had lost"
 			],
 			correctAnswer: 2,
-			explanation: "Losing the key happened in the past, but it has a clear result or impact on the present (being unable to open the door). We use the 📏 Present Perfect tense."
+			explanation: "Losing the key happened in the past, but it has a clear result or impact on the present (being unable to open the door). We use the Present Perfect tense."
 		},
 		{
 			id: 9,
@@ -138,7 +138,7 @@ export default function EVEnglishTensesQuiz(): React.JSX.Element {
 				"are going"
 			],
 			correctAnswer: 2,
-			explanation: "This is a First Conditional sentence describing a likely future result (\"next weekend\") based on a real condition. We use the ⏳ Simple Future tense in the main clause."
+			explanation: "This is a First Conditional sentence describing a likely future result (\"next weekend\") based on a real condition. We use the Simple Future tense in the main clause."
 		}
 	];
 

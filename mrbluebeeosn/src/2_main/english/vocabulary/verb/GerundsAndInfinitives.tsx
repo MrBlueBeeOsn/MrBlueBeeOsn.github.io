@@ -373,7 +373,7 @@ export default function GerundsAndInfinitives(): React.JSX.Element {
 			
 					<li>i <span className="pill-teal">enJOY SWIMming.</span> → correct</li>
 					<li className="list-none">I <span className="pill-teal">love swimming.</span></li>
-					<li className="list-none">⏳ Action Time in the Simple Present Tense</li>
+					<li className="list-none">Action Time in the Simple Present Tense</li>
 					<li className="margin-bottom-20 list-none">The word "enJOY" is often followed by a verb with the -ing ending (specifically, "SWIMming" in this case) to express a general hobby or pleasure in the present.</li>
 			
 					<li>i <strong>enJOY</strong> to SWIM. → wrong</li>
@@ -387,7 +387,7 @@ export default function GerundsAndInfinitives(): React.JSX.Element {
 			
 					<li>i <span className="pill-teal">WANT</span> to <span className="pill-teal">GO.</span> → correct</li>
 					<li className="list-none">I <span className="pill-teal">want</span> to <span className="pill-teal">go</span> there.</li>
-					<li className="list-none">⏳ Action Time in the Simple Present Tense</li>
+					<li className="list-none">Action Time in the Simple Present Tense</li>
 					<li className="margin-bottom-20 list-none">The word "WANT" is used to express a desire in the present, and it is immediately followed by an action verb preceded by "to" (e.g., "to GO").</li>
 
 					<li>i <strong>WANT</strong> GOing → horribly wrong</li>

@@ -19,13 +19,13 @@ export default function PREsentPERfect(): React.JSX.Element {
 
 			<h1 className="margin-y-50 text-center">PREsent PERfect</h1>					
 
-			<h4 className="margin-bottom-30 text-center">Understanding 📏 the Time Frame of the Present Perfect Tense</h4>
+			<h4 className="margin-bottom-30 text-center">Understanding  the Time Frame of the Present Perfect Tense</h4>
 
-			<p>Have you ever wondered, “📏 Is the Present Perfect Tense used to talk about actions that were not yet completed in the past?” This is a very common question among English learners, and the answer is partly correct, but not entirely. Let’s dive deeper into this tense together so you can fully understand and use it correctly!</p>
+			<p>Have you ever wondered, “Is the Present Perfect Tense used to talk about actions that were not yet completed in the past?” This is a very common question among English learners, and the answer is partly correct, but not entirely. Let’s dive deeper into this tense together so you can fully understand and use it correctly!</p>
 
-			<h3 className="margin-y-50 text-center">📏 What Is the Present Perfect Tense?</h3>
+			<h3 className="margin-y-50 text-center">What Is the Present Perfect Tense?</h3>
 
-			<p>📏 The Present Perfect Tense is formed using "have/has" + the verb in the past participle form (V3).</p>
+			<p>The Present Perfect Tense is formed using "have/has" + the verb in the past participle form (V3).</p>
 
 			<p className="text-indent-whole">For example:</p>
 
@@ -43,9 +43,9 @@ export default function PREsentPERfect(): React.JSX.Element {
 
 				</ul>
 
-			<p className="margin-top-20">Unlike ⏳ the time of the action in the Past Simple, 📏 the time of the action in the Present Perfect is always connected to the present. It not only describes the past but also emphasizes the consequences or the continuation of the action up to the present.</p>
+			<p className="margin-top-20">Unlike  the time of the action in the Past Simple,  the time of the action in the Present Perfect is always connected to the present. It not only describes the past but also emphasizes the consequences or the continuation of the action up to the present.</p>
 
-			<h3 className="margin-y-50 text-center">The Main Meanings of 📏 the Present Perfect Tense</h3>
+			<h3 className="margin-y-50 text-center">The Main Meanings of  the Present Perfect Tense</h3>
 
 			{/* 1. Hành động bắt đầu trong quá khứ và vẫn tiếp diễn đến hiện tại */}
 
@@ -60,7 +60,7 @@ export default function PREsentPERfect(): React.JSX.Element {
 						<li>i <strong>have WORKED</strong> at this COMpany for FIVE YEARS.</li>
 						<li className="margin-bottom-20 list-none">I've been employed at this company for the last five years.</li>
 
-						<li className="list-none">This sentence uses 📏 the Present Perfect Tense with the word "for" to indicate an action that began in the past and is still ongoing at the present time (I’m still working at this company now).</li>
+						<li className="list-none">This sentence uses  the Present Perfect Tense with the word "for" to indicate an action that began in the past and is still ongoing at the present time (I’m still working at this company now).</li>
 
 						<li className="list-none">→ Started working 5 years ago → still working now → the action hasn’t ended.</li>
 
@@ -120,13 +120,13 @@ export default function PREsentPERfect(): React.JSX.Element {
 					</ul>
 			</div>
 
-				<h3 className="margin-y-50 text-center">Quick Comparison with ⏳ the Simple Past Tense</h3>
+				<h3 className="margin-y-50 text-center">Quick Comparison with  the Simple Past Tense</h3>
 
 				<table className="margin-y-50">
 					<thead>
 						<tr>
-							<th>📏 Time Period of Action in the Present Perfect Tense</th>
-							<th>⏳ Action Time in the Simple Past</th>
+							<th>Time Period of Action in the Present Perfect Tense</th>
+							<th>Action Time in the Simple Past</th>
 						</tr>
 					</thead>
 
@@ -166,7 +166,7 @@ export default function PREsentPERfect(): React.JSX.Element {
 
 			<p>→ Use the past simple: If you're simply recounting a past event as something that has already happened.</p>
 
-			<p className="margin-top-20">📏 The Present Perfect Tense isn’t hard - you’ll get the hang of it with a little practice! Try writing a few sentences about yourself using this tense and see how it goes:</p>
+			<p className="margin-top-20">The Present Perfect Tense isn’t hard - you’ll get the hang of it with a little practice! Try writing a few sentences about yourself using this tense and see how it goes:</p>
 			
 				<ul className="list-square">
 			

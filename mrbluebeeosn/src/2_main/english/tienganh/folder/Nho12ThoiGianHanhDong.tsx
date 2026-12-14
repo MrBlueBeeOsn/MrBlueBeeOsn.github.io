@@ -51,7 +51,7 @@ export default function Nho12ThoiGianHanhDong(): React.JSX.Element {
 
 					</ul>
 
-				<p className="margin-top-20">→ Mỗi mã đại diện cho một thì, dễ gọi tên: “A1 là ⏳ Thời Gian Hành Động ở Hiện Tại Đơn”, “C4 là 🏃‍♂️ Khoảng Thời Gian Hành Động ở Tương Lai Hoàn Thành Tiếp Diễn”!</p>
+				<p className="margin-top-20">→ Mỗi mã đại diện cho một thì, dễ gọi tên: “A1 là Thời Gian Hành Động ở Hiện Tại Đơn”, “C4 là 🏃‍♂️ Khoảng Thời Gian Hành Động ở Tương Lai Hoàn Thành Tiếp Diễn”!</p>
 
 			</div>
 
