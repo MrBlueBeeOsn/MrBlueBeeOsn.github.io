@@ -647,6 +647,12 @@ export default function GrammarIndex(): React.JSX.Element {
             
             <li>
               <div className="li-content">
+                <Link to="/grammar/the-adjective-trap">The Adjective Trap</Link>
+              </div>
+            </li>
+            
+            <li>
+              <div className="li-content">
                 <Link to="/grammar/recognizing-adjectives">Recognizing ADJECTIVES</Link>
               </div>
             </li>

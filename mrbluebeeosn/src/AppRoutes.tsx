@@ -110,6 +110,7 @@ const Posts = lazy(() => import('@/data/Posts'));
 	
 	// Adj
 	const RecognizingADjectives = lazy(() => import('@/2_main/english/grammar/adj/RecognizingADjectives'));
+	const TheAdjectiveTrap = lazy(() => import('@/2_main/english/grammar/adj/TheAdjectiveTrap'));
 	
 	// Modern Grammar
 	
@@ -746,7 +747,7 @@ export default function AppRoutes(): React.JSX.Element {
 
 					{/* Adj */}
 					<Route path="/grammar/recognizing-adjectives" element={<RecognizingADjectives />} />
-					
+					<Route path="/grammar/the-adjective-trap" element={<TheAdjectiveTrap />} />
 
 					{/* Modern Grammar */}
 					<Route path="/grammar/preposition-phrase" element={<PrepositionPhrase />} />

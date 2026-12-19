@@ -575,6 +575,15 @@
       "content": "Test your knowledge of phrasal verb forms with this quiz! Challenge yourself and see how well you know the different forms of phrasal verbs in English.",
       "slug": "grammar/phrasal-verb-forms-11-20",
       "date": "2026-12-14"
+    },
+    { 
+      "id": "TheAdjectiveTrap",
+      "categoryDisplay": "Grammar",
+      "categorySlug": "grammar",
+      "title": "The Adjective Trap",
+      "content": "English Isn’t Backwards: The Adjective Trap for Vietnamese Speakers",
+      "slug": "grammar/the-adjective-trap",
+      "date": "2026-12-19"
     }
   ]
 }

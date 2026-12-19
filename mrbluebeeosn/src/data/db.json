@@ -1090,6 +1090,17 @@
       "likes": 0
     },
     {
+      "id": "TheAdjectiveTrap",
+      "categoryDisplay": "Grammar",
+      "categorySlug": "grammar",
+      "title": "The Adjective Trap",
+      "content": "English Isn’t Backwards: The Adjective Trap for Vietnamese Speakers",
+      "slug": "grammar/the-adjective-trap",
+      "date": "2026-12-19",
+      "views": 0,
+      "likes": 0
+    },
+    {
       "id": "Pronunciation",
       "categoryDisplay": "Pronunciation",
       "categorySlug": "pronunciation",
