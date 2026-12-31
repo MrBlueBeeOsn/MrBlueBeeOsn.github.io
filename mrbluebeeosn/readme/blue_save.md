@@ -1,8 +1,8 @@
 npm install -g npm@11.6.2
 
-cd D:\GitHub\Black\MrBlackBeeOsn.github.io\mrblackbeeosn
-cd D:\GitHub\Blue\MrBlueBeeOsn.github.io\mrbluebeeosn
-cd D:\GitHub\Black\MrBlackBeeOsn.github.io\mrblackbeeosn
+cd /d/GitHub/Blue/MrBlueBeeOsn.github.io/mrbluebeeosn
+cd /d/GitHub/Green/MrGreenBeeOsn.github.io/mrgreenbeeosn
+cd /d/GitHub/Plum/MrPlumBeeOsn.github.io/mrplumbeeosn
 
 
 Mở Command Palette:
